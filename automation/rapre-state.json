@@ -14,19 +14,7 @@
   ],
   "next_index": 4,
   "next_slot": "2026-12-07T20:00:00+09:00",
-  "prepared": [
-    {
-      "slot": "2026-12-04T20:00:00+09:00",
-      "format": "trial_reel",
-      "folder": "posts/rapre/2026-12-04_hearing",
-      "status": "予約済み",
-      "metricool_ids": [
-        451836467,
-        451836479
-      ],
-      "note": "定時の木曜実行は新規生成・再予約をせず、Metricoolの2件を確認して next_trial_slot を 2026-12-11 へ進め、prepared を空にする。discovery_log は記入済み。"
-    }
-  ],
+  "prepared": [],
   "log": [
     {
       "slot": "2026-10-12T08:00:00+09:00",
@@ -761,7 +749,7 @@
       "note": "代表から伝えられた紹介でのお問い合わせ・ご来店の数だけを記録する。2026-10-13時点で記録なし。"
     }
   ],
-  "next_trial_slot": "2026-12-04T20:00:00+09:00",
+  "next_trial_slot": "2026-12-11T20:00:00+09:00",
   "discovery_series": "40代のカラダ図鑑 / BODY NOTE（金曜トライアルリール。6カテゴリーの順番とは別枠）",
   "discovery_log": [
     {
@@ -858,7 +846,7 @@
         451836467,
         451836479
       ],
-      "note": "2026-12-03 09:31 予約2件（トライアルリール instagram のみ・shareTrialAutomatically=false、ストーリーズ instagram＋facebook、20:00、draftではない、PENDING）を読み戻して確認。"
+      "note": "2026-12-03 09:31 予約2件（トライアルリール instagram のみ・shareTrialAutomatically=false、ストーリーズ instagram＋facebook、20:00、draftではない、PENDING）を読み戻して確認。 2026-12-03 19:50の定時木曜実行でも2件（20:00、draftではない、PENDING、トライアルリール shareTrialAutomatically=false）を再確認。"
     }
   ]
 }
