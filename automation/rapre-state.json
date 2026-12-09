@@ -12,8 +12,8 @@
     "木曜 20:00 リール＋ストーリーズ（新着）",
     "金曜 20:00 トライアルリール「40代のカラダ図鑑」＋ストーリーズ（月曜投稿の保存版リマインド）"
   ],
-  "next_index": 5,
-  "next_slot": "2026-12-10T20:00:00+09:00",
+  "next_index": 0,
+  "next_slot": "2026-12-14T20:00:00+09:00",
   "prepared": [],
   "log": [
     {
@@ -259,6 +259,20 @@
       "metricool_ids": [
         456263695,
         456263702
+      ]
+    },
+    {
+      "slot": "2026-12-10T20:00:00+09:00",
+      "format": "reel+story（Instagram＋Facebookページ）",
+      "category": "カラダの不調",
+      "theme": "夜中の足のつり（こむら返り）と寝る前のストレッチ：週1回以上夜中に足がつる55歳超の80人で、毎晩寝る直前にふくらはぎと太もも裏を6週間のばしたグループは、何もしないグループより足がつる回数が1晩あたり平均1.2回少なく、痛みの強さも10cmの目盛りで平均1.3cm低かった（10-29の肩こりと筋力トレーニング、11-19の腰痛と歩く習慣とは別の切り口：夜間の筋肉のけいれんとストレッチ）",
+      "send_to": "冬の夜中に足がつって目が覚める、と話していた同年代の友人",
+      "keyword": "足がつる",
+      "folder": "posts/rapre/2026-12-10_legcramp",
+      "evidence": "Hallegraeff JM, van der Schans CP, de Ruiter R, de Greef MH. Stretching before sleep reduces the frequency and severity of nocturnal leg cramps in older adults: a randomised trial. J Physiother 2012;58(1):17-22（PEDro 記録 search.pedro.org.au/search-results/record-detail/31037 で確認：55歳超・80人、ふくらはぎと太もも裏を毎晩寝る直前に6週間、対照は特別なストレッチなし、回数の差 1.2回/晩（95%CI 0.6〜1.8）、痛み VAS差 1.3cm（95%CI 0.9〜1.7）、参加者・セラピストは非盲検、評価者は盲検、全員完了）／同著者らの書簡 J Physiother 2014;60(3):174-175（core.ac.uk/download/518778117.pdf で確認：対象は週1回以上夜間に足がつる55歳超、対照の回数 2.4回/晩、盲検化と客観的測定はできなかったと著者が回答、Garrison氏の批判あり）。PubMed の抄録は自動取得が遮られ未読、本文（性別・平均年齢・募集地）は未確認",
+      "metricool_ids": [
+        460633795,
+        460633817
       ]
     }
   ],
