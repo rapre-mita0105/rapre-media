@@ -1,958 +1,972 @@
 {
-  "rotation": [
-    "美肌",
-    "化粧品",
-    "姿勢",
-    "健康",
-    "食事",
-    "カラダの不調"
-  ],
-  "slots": [
-    "月曜 20:00 カルーセル＋ストーリーズ（新着）",
-    "木曜 20:00 リール＋ストーリーズ（新着）",
-    "金曜 20:00 トライアルリール「40代のカラダ図鑑」＋ストーリーズ（月曜投稿の保存版リマインド）"
-  ],
-  "next_index": 0,
-  "next_slot": "2026-12-14T20:00:00+09:00",
-  "prepared": [],
-  "log": [
-    {
-      "slot": "2026-10-12T08:00:00+09:00",
-      "category": "美肌",
-      "theme": "睡眠の質とお肌のバリア機能",
-      "evidence": "Oyetakin-White et al. 2015, Clin Exp Dermatol 40(1):17-22",
-      "folder": "posts/rapre/2026-10-12_skin",
-      "format": "carousel+reel+story（旧ルール）"
-    },
-    {
-      "slot": "2026-10-15T20:00:00+09:00",
-      "category": "化粧品",
-      "theme": "日焼け止めの塗る量とSPF（表示値は2mg/cm²での測定）",
-      "evidence": "Ou-Yang H, Stanfield J, Cole C, Appa Y, Rigel D. J Am Acad Dermatol 2012;67(6):1220-7（PubMed 22463921の抄録で確認。被験者数は抄録で未確認）",
-      "folder": "posts/rapre/2026-10-15_sunscreen",
-      "format": "reel+story",
-      "send_to": "毎朝、日焼け止めを手早く薄くのばして出かける友人や同僚",
-      "metricool_ids": [
-        395763216,
-        395763252
-      ]
-    },
-    {
-      "slot": "2026-10-19T20:00:00+09:00",
-      "category": "姿勢",
-      "theme": "スマートフォンを見る姿勢と呼吸機能",
-      "evidence": "Kang 2016; Han 2016 (J Phys Ther Sci); Zafar 2018 (Biomed Res Int)",
-      "folder": "posts/rapre/2026-10-19_posture",
-      "format": "carousel",
-      "send_to": "夕方になると肩が上がり、ため息が増えている同僚や友人",
-      "metricool_ids": [
-        394509443,
-        394509456
-      ],
-      "note": "2026-10-18の実行でMetricoolの予約2件（通常投稿・ストーリーズ、20:00、draftではない）を確認。08:00の旧リールは下書きのまま（公開しない）。5枚目は2026-10-13時点の旧CTA形式のまま公開。"
-    },
-    {
-      "slot": "2026-10-22T20:00:00+09:00",
-      "category": "健康",
-      "theme": "週に120分以上、自然の中で過ごす時間と、健康・満たされている感覚（1回でも分けても同じ傾向）",
-      "evidence": "White MP, Alcock I, Grellier J, et al. Spending at least 120 minutes a week in nature is associated with good health and wellbeing. Sci Rep 2019（s41598-019-44097-3。nature.com本文で確認：英国MENE調査 約2万人、横断研究、女性・男性／65歳以上・未満で同傾向、分け方で差なし、因果は不明）",
-      "folder": "posts/rapre/2026-10-22_nature",
-      "format": "reel+story",
-      "send_to": "平日の疲れから、週末はつい家で過ごしがちな友人",
-      "keyword": "週末の過ごし方",
-      "metricool_ids": [
-        402161428,
-        402161482
-      ],
-      "note": "2026-10-21夜、代表の依頼で作り直し（旧案：座りっぱなしと食後の血糖。医療寄り・対象者が合わない・言葉と見た目が弱い、との判断）。Metricoolの同じ予約2件を差し替え。"
-    },
-    {
-      "slot": "2026-10-26T20:00:00+09:00",
-      "category": "食事",
-      "theme": "カルシウムの推奨量（30〜49歳女性 1日650mg）と、20歳以上女性の平均摂取量（1日494mg）",
-      "evidence": "厚生労働省「日本人の食事摂取基準（2025年版）」策定検討会報告書のカルシウムの表（建帛社刊の転載PDFで確認：女性30〜49歳・50〜64歳 推定平均必要量550・推奨量650・耐容上限量2500mg/日）／公益財団法人長寿科学振興財団 健康長寿ネット「カルシウムの働きと1日の摂取量」（2025-02-19更新）で、令和元年国民健康・栄養調査の女性20歳以上の平均494mg（一般食品から）、骨は約3か月で形成と吸収をくり返し女性は閉経後に骨量が減少、食品の含有量（普通牛乳110mg/100g、いりごま1200mg/100g・大さじ1=9g）を確認。厚労省の調査報告本体（年齢階級別・40代の値）は今回読めず未確認。",
-      "folder": "posts/rapre/2026-10-26_calcium",
-      "format": "carousel+story",
-      "send_to": "朝はコーヒーだけで出かけ、乳製品をあまり口にしない同年代の友人",
-      "keyword": "カルシウム",
-      "metricool_ids": [
-        405589212,
-        405589226
-      ]
-    },
-    {
-      "slot": "2026-10-29T20:00:00+09:00",
-      "category": "カラダの不調",
-      "theme": "女性の自覚症状で最も多い肩こりと、1日2分・週5日・10週間の筋力トレーニングで首や肩の痛みの程度が下がったという報告",
-      "evidence": "厚生労働省「2019年 国民生活基礎調査の概況」（k-tyosa19/dl/04.pdf 本文で確認：女の有訴者率は「肩こり」が最も高く、次いで「腰痛」「手足の関節が痛む」）／Andersen LL, Saervoll CA, Mortensen OS, Poulsen OM, Hannerz H, Zebis MK. Effectiveness of small daily amounts of progressive resistance training for frequent neck/shoulder pain: randomised controlled trial. Pain 2011;152(2):440-446（PMID 21177034。PEDroの記録とucviden.dkの抄録で確認：週30時間以上働く首・肩の痛みがよくある成人198人（女性174人）、ゴムチューブの漸増抵抗トレーニング1日2分または12分・週5日・10週間、対照は週1回の健康情報。痛み0-10で2分群−1.4、12分群−1.9、圧痛も低下。種目の詳細と長期経過は未確認）",
-      "folder": "posts/rapre/2026-10-29_shoulder",
-      "format": "reel+story",
-      "send_to": "「肩こりは昔からだから」と、あきらめ気味に話す友人",
-      "keyword": "肩こり",
-      "metricool_ids": [
-        408801389,
-        408801434
-      ]
-    },
-    {
-      "slot": "2026-11-02T20:00:00+09:00",
-      "category": "美肌",
-      "theme": "冬は夏よりも、洗浄成分へのお肌の反応が大きく、気温の低さと空気中の水分の少なさが強く関わっていた（何もしていないときの水分蒸発量は季節差ほぼなし）",
-      "evidence": "Löffler H, Happle R. Influence of climatic conditions on the irritant patch test with sodium lauryl sulphate. Acta Derm Venereol 2003;83:338-341（medicaljournals.se のPDF本文で確認：18〜60歳の487人〈女性281〉、2000年1月〜2001年12月、前腕に0.5% SLSを48時間貼付しΔTEWLを測定。気温・水蒸気圧・絶対/相対湿度がΔTEWLと相関、冬は夏より反応が大きい、主因は低い環境湿度と結論、相対湿度の寄与は小さい、基礎TEWLに季節差ほぼなし。観察研究・腕のみ・アトピー除外・気象は16km先の観測所）／室内湿度40%の目安：建築物環境衛生管理基準の相対湿度40%以上70%以下（国立保健医療科学院 本間義規 令和7年2月7日 研修資料 mhlw.go.jp/content/10900000/001394369.pdf で確認）",
-      "folder": "posts/rapre/2026-11-02_winterskin",
-      "format": "carousel+story",
-      "send_to": "「冬になると、洗顔のあとにお肌がつっぱる」と話す同年代の友人",
-      "keyword": "冬の乾燥",
-      "metricool_ids": [
-        412820082,
-        412820093
-      ]
-    },
-    {
-      "slot": "2026-11-05T20:00:00+09:00",
-      "category": "化粧品",
-      "theme": "日焼け止めを毎日塗るグループは、好きなときに塗るグループより、4年半後に手の甲のお肌の老化が進んだと判定される割合が24%低かった（塗る量を扱った10-15とは別の切り口：毎日の習慣か否か）",
-      "evidence": "Hughes MCB, Williams GM, Baker P, Green AC. Sunscreen and prevention of skin aging: a randomized trial. Ann Intern Med 2013;158(11):781-790（PMID 23732711。read.qxmd.com の抄録とMDedgeの解説記事で確認：オーストラリア・ナンボーのランダム化比較試験、55歳未満の成人903人、毎日の広域スペクトル日焼け止め群と任意使用群（β-カロテン併用は2×2）、約4.5年、手の甲のレプリカによる皮膚表面微細形状を盲検で評価、毎日群で光老化の増加が24%少ない（相対オッズ0.76、95%CI 0.59-0.98）。限界：欠測あり・検出力が控えめ・色白で日焼けしやすい参加者が9割超。SPF値と塗布部位の規定はこの実行で未確認のため投稿に載せず。共著者名は記憶による補記で、資料上は筆頭著者 Hughes のみ確認）",
-      "folder": "posts/rapre/2026-11-05_dailysunscreen",
-      "format": "reel+story",
-      "send_to": "「日焼け止めは夏だけ」と話す同年代の友人",
-      "keyword": "日焼け止め",
-      "metricool_ids": [
-        416343974,
-        416344002
-      ]
-    },
-    {
-      "slot": "2026-11-09T20:00:00+09:00",
-      "prepared_at": "2026-11-07（土）代表の指示で前倒し制作",
-      "category": "姿勢",
-      "theme": "背すじを伸ばして座った人は、背中を丸めて座った人より、人前でのスピーチ課題で自己評価と気分が高く恐れが少なかった（姿勢と気持ちの関係。10-19の呼吸・過去の骨盤/頭の重さ/股関節とは別の切り口）",
-      "evidence": "Nair S, Sagar M, Sollers J 3rd, Consedine N, Broadbent E. Do slumped and upright postures affect stress responses? A randomized trial. Health Psychol 2015;34(6):632-641. doi:10.1037/hea0000146（PMID 25222091。qigonginstitute.org の抄録転載で確認：74人を背すじを伸ばす／丸める座位に無作為割付、理学療法用テープで保持、カバーストーリーあり、読み課題とTrierの社会的ストレス・スピーチ課題。伸ばした群で自己評価・覚醒・気分が高く恐れが少ない、丸めた群でスピーチの否定的感情語と一人称単数が多い。伸ばした群は脈圧が高い。PubMed本体は取得できず、参加者の性別・年齢・国の詳細は抄録で未確認〈ニュージーランドは著者所属のAuckland大学の記録による〉。PubPeerにコメントがあるが内容は読めず未確認）",
-      "folder": "posts/rapre/2026-11-09_uprightposture",
-      "format": "carousel+story（Instagram＋Facebookページ）",
-      "send_to": "大事な打ち合わせや発表の前に、緊張しやすい同年代の友人",
-      "keyword": "猫背",
-      "metricool_ids": [
-        420325446,
-        420325458
-      ],
-      "note": "2026-11-08 19:50の日曜実行で、Metricoolの予約2件（420325446 通常投稿・420325458 ストーリーズ、20:00、instagram＋facebook、draftではない、PENDING）を確認。Facebookのみの重複2件（420326168・420326164）は下書きのまま（数えない）。前倒し制作（2026-11-07）、Facebook追加（2026-11-08 08:06）。"
-    },
-    {
-      "slot": "2026-11-12T20:00:00+09:00",
-      "category": "健康",
-      "theme": "1日の歩数と亡くなるリスク：60歳未満では1日8,000〜10,000歩あたりで下がり方が横ばい（60歳以上は6,000〜8,000歩）。厚生労働省の成人の目安は1日約8,000歩以上に当たる身体活動（10-22の自然の中で過ごす時間とは別の切り口）",
-      "evidence": "Paluch AE, et al. Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts. Lancet Public Health 2022;7(3):e219-e228（UCL Discovery の本文PDFで確認：47,471人・死亡3,013、歩数計1週間、四分位HR 0.60/0.55/0.47、男女で同傾向、観察研究で因果不明、高所得国中心）／厚生労働省『健康づくりのための身体活動・運動ガイド2023（成人版）』mhlw.go.jp/content/001195866.pdf で確認",
-      "folder": "posts/rapre/2026-11-12_dailysteps",
-      "format": "reel+story",
-      "send_to": "「1万歩なんて無理」と、歩くことをあきらめかけている同年代の友人",
-      "keyword": "ウォーキング",
-      "metricool_ids": [
-        424267174,
-        424267188
-      ],
-      "note": "2026-11-11の実行で予約2件（リール・ストーリーズ、いずれも instagram＋facebook、draftではない）を読み戻して確認。"
-    },
-    {
-      "slot": "2026-11-16T20:00:00+09:00",
-      "prepared_at": "2026-11-15 18:06（日）代表の「再開」の指示で、定時の日曜実行（19:47）より前に制作",
-      "category": "食事",
-      "theme": "鉄分は合わせる飲み物で変わる：パンの食事と一緒に紅茶・コーヒー・ハーブティーを飲むと非ヘム鉄の吸収が50〜90%低下。ビタミンCやたんぱく質は吸収を高める（10-26のカルシウムの推奨量と摂取量とは別の切り口：吸収と組み合わせ）",
-      "evidence": "Hurrell RF, Reddy M, Cook JD. Inhibition of non-haem iron absorption in man by polyphenolic-containing beverages. Br J Nutr 1999;81:289-295（doc.rero.ch の本文PDFで確認：19〜40歳の77人〈男23・女54〉、8つの試験、パンの食事に飲み物を合わせ放射性鉄の赤血球への取り込みで測定。ポリフェノール20〜50mg/杯で50〜70%、100〜400mg/杯で60〜90%低下。紅茶・コーヒーにミルクを加えても影響はほとんどなし。1回の食事での吸収で、長期の鉄の状態は未検討）／健康長寿ネット「鉄の働きと1日の摂取量」（2025-02-26更新）で、吸収率は約15%、ヘム鉄・非ヘム鉄、たんぱく質・ビタミンCで吸収が高まる、タンニン・フィチン酸・シュウ酸で抑えられる、食事摂取基準2025の30〜49歳女性 推奨量 月経あり10.5mg・なし6.0mgを確認／NIH ODS Iron Fact Sheet で、ビタミンCと肉・魚が非ヘム鉄の吸収を高める、月経のある女性は損失が多いことを確認。飲み物を食事から何分離せばよいかは未確認のため投稿に載せず",
-      "folder": "posts/rapre/2026-11-16_iron",
-      "format": "carousel+story（Instagram＋Facebookページ）",
-      "send_to": "ランチを、パンと紅茶やコーヒーで手早く済ませがちな同年代の友人",
-      "keyword": "鉄分",
-      "metricool_ids": [
-        428710435,
-        428710443
-      ],
-      "note": "2026-11-15 18:06に予約2件（通常投稿・ストーリーズ、いずれも instagram＋facebook、20:00、draftではない、PENDING）を読み戻して確認。19:47の日曜実行は、この枠の予約が既にあるため新規生成・再予約は不要。"
-    },
-    {
-      "slot": "2026-11-19T20:00:00+09:00",
-      "prepared_at": "2026-11-16 09:30（月）代表の「進めてください」の指示で、定時の水曜実行より前に制作",
-      "category": "カラダの不調",
-      "theme": "腰痛がおさまったあとの歩く習慣：腰痛がおさまった大人701人で、歩く習慣（週3回から週5回・1回30分以上へ）と理学療法士の面談6回のグループは、次に生活に差し支える腰痛が出るまでの期間の中央値が208日（何もしないグループ112日）（10-29の肩こりと筋力トレーニングとは別の切り口：腰痛の再発と歩くこと）",
-      "evidence": "Pocovi NC, et al. WalkBack RCT. Lancet 2024;404(10448):134-144（PubMed/BVS の抄録で確認：701人、女性81%、平均54歳、HR 0.72、中央値208日 vs 112日、追跡12〜36か月、対照は治療なし、下肢の有害事象は介入群で多い 100 vs 54）／同試験の計画書 BMJ Open 2020;10:e037149（本文で確認：週3回から始め週5回・1回30分以上へ、理学療法士の面談6回〈対面3・電話3〉、参加者は盲検化なし、腰痛がおさまって6か月以内が対象）。国民生活基礎調査2022の女性の有訴者率は1位が腰痛・2位が肩こりと読めたが、10-29の投稿（肩こりが最多）と食い違い、年次の対応を確かめきれなかったため投稿に載せず",
-      "folder": "posts/rapre/2026-11-19_backwalk",
-      "format": "reel+story（Instagram＋Facebookページ）",
-      "send_to": "長く続いた腰痛がやっとおさまって、ほっとしている同年代の友人",
-      "keyword": "腰痛",
-      "metricool_ids": [
-        429443210,
-        429443217
-      ],
-      "note": "2026-11-16 09:30に予約2件（リール・ストーリーズ、いずれも instagram＋facebook、20:00、draftではない、PENDING）を読み戻して確認。水曜の定時実行は、この枠の予約が既にあるため新規生成・再予約は不要。 2026-11-18 19:50の水曜定時実行で、同じ2件（429443210 リール・429443217 ストーリーズ、20:00、instagram＋facebook、draftではない、PENDING）を再確認。新規生成・再予約なし。"
-    },
-    {
-      "slot": "2026-11-23T20:00:00+09:00",
-      "category": "美肌",
-      "theme": "飲む水とお肌の水分：大人のカラダからは1日に約2.5Lの水が出ていき、飲み水の目安は約1.2L。1日約2Lの水を足した30日の研究で、お肌の水分の数値が上がり、もともと飲む量が少なかった人ほど変化が大きかった（10-12の睡眠とバリア機能、11-02の冬の洗浄成分への反応、過去のターンオーバー・UVA・コルチゾールとは別の切り口：内側からの水分）",
-      "evidence": "協会けんぽ 保健師・管理栄養士による健康コラム 2023年7月号（kyoukaikenpo.or.jp/file/R5.7kennkoukoramu.pdf 本文で確認：1日に2.5L失われる〈尿や便1.6L＋呼吸や汗0.9L〉、食事1L・代謝0.3L・残り1.2L、参考に厚生労働省『健康のため水を飲もう』、睡眠前後・入浴前後などのタイミング、一度にたくさん飲むと腎臓に負担、治療中の方は医師に相談）／千葉県営水道『健康を支える「水」』（補給と排出は約2.5L、飲み水1.2L位）／Palma L, Tavares Marques L, Bujan J, Monteiro Rodrigues L. Dietary water affects human skin hydration and biomechanics. Clin Cosmet Investig Dermatol 2015;8:413-421（dovepress本文で確認：22〜34歳の女性49人、4週間、1日約2,000mLを追加、表面・深部の水分が両群で向上し飲水量が少ない群〈<3,200mL/日、n=38〉で有意に大きい、全部位で変化、TEWLは変化なし、対照群・無作為化の記載なし。抄録では水を足したのは『Group 2』と書かれ本文の方法と食い違う点は未解決。厚生労働省の元ページ自体は未読）",
-      "folder": "posts/rapre/2026-11-23_water",
-      "format": "carousel+story（Instagram＋Facebookページ）",
-      "send_to": "デスクでお水をほとんど飲まないまま、夕方を迎えている同僚",
-      "keyword": "水分補給",
-      "metricool_ids": [
-        437449491,
-        437449507
-      ],
-      "note": "2026-11-22 19:50（日）定時実行で予約2件（カルーセル・ストーリーズ、いずれも instagram＋facebook、20:00、draftではない、PENDING）を読み戻して確認。checkerが『乾燥肌』を「肌」表記違反と判定するため keyword を『水分補給』に変更。"
-    },
-    {
-      "slot": "2026-11-26T20:00:00+09:00",
-      "format": "reel+story（Instagram＋Facebookページ）",
-      "category": "化粧品",
-      "theme": "期限表示のない化粧品の理由：製造（輸入）後、適切な保存条件で3年を超えて品質が安定な化粧品は使用期限の記載が不要。ビタミンC（アスコルビン酸）類・酵素を含むもの、3年以内に変化するおそれのあるものは記載が必要。3年は開封前の考え方で、開封後の期限の規定ではない（10-15の塗る量、11-05の毎日塗る習慣とは別の切り口：化粧品の表示と保管）",
-      "send_to": "年末の片づけで、何年も前の化粧品を引き出しから見つけた友人",
-      "keyword": "化粧品の使用期限",
-      "evidence": [
-        "昭和55年厚生省告示第166号（mhlw.go.jp 法令等データベース、令和7年厚生労働省告示第324号で題名改称）",
-        "薬機法第61条第5号（神奈川県・東京都の化粧品表示資料で確認）",
-        "開封後の保管：花王の案内（デイリースポーツ 2023-03-01 記事内の引用）"
-      ],
-      "folder": "posts/rapre/2026-11-26_cosmeticexpiry",
-      "metricool_ids": [
-        441552928,
-        441552949
-      ]
-    },
-    {
-      "slot": "2026-11-30T20:00:00+09:00",
-      "category": "姿勢",
-      "theme": "デスクワークは1時間を超えて続けない：厚生労働省の情報機器作業ガイドラインでは、一連続作業時間が1時間を超えないようにし次の作業までに10〜15分の作業休止、その間に1〜2回の小休止。時折立位を交える、画面の上端は眼の高さかやや下・視距離40cm以上、深く腰かけ背もたれに背をあて足裏全体を床に（10-19の呼吸、11-09の姿勢と気持ち、過去の骨盤/頭の重さ/股関節とは別の切り口：座り続ける時間と作業環境）",
-      "evidence": "厚生労働省『情報機器作業における労働衛生管理のためのガイドライン』（基発0712第3号 令和元年7月12日、一部改正 基発1201第7号 令和3年12月1日）mhlw.go.jp/content/000539604.pdf 本文で確認（作業時間管理・ディスプレイ・作業姿勢・職場体操等の項）。職場の労働衛生管理の目安であり、個人の不調の予防を示す研究ではない旨を投稿に明記。座り続けの研究（PMC6122014）は取得できず不使用",
-      "folder": "posts/rapre/2026-11-30_deskbreak",
-      "format": "carousel+story（Instagram＋Facebookページ）",
-      "send_to": "朝から夕方まで、ほとんど席を立たずに画面に向かっている同僚",
-      "keyword": "デスクワーク",
-      "metricool_ids": [
-        446289821,
-        446289827
-      ],
-      "note": "2026-11-29 19:55の日曜実行で予約2件（通常投稿・ストーリーズ、いずれも instagram＋facebook、20:00、draftではない、PENDING）を読み戻して確認。週報2026-11-28のとおりMetricoolの月20件の上限（12-01リセット）で公開されないおそれあり。"
-    },
-    {
-      "slot": "2026-12-03T20:00:00+09:00",
-      "format": "reel+story（Instagram＋Facebookページ）",
-      "category": "健康",
-      "theme": "湯船につかる習慣と心臓や脳の血管の病気：ほぼ毎日湯船につかる人は週0〜2回の人に比べ、心臓や脳の血管の病気のリスクが約28%低かった（HR0.72）。お湯の温度で好ましい温度ははっきりせず（10-22の自然の中で過ごす時間、11-12の歩数、過去の冷えと体温とは別の切り口：入浴の頻度）",
-      "send_to": "冬でもシャワーだけで済ませている、忙しい同年代の友人や同僚",
-      "keyword": "湯船",
-      "evidence": "Ukai T, Iso H, Yamagishi K, et al. Habitual tub bathing and risks of incident coronary heart disease and stroke. Heart 2020;106(10):732-（heart.bmj.com 本文で確認：JPHC Study Cohort I、1990年に40〜59歳の30,076人、2009年末まで追跡、ほぼ毎日 vs 週0〜2回で総CVD HR0.72〈0.62-0.84〉、脳卒中0.74、CHD0.65、突然死とは関連なし、温度による差なし、自己申告・ベースライン1回のみ・観察研究）。消費者庁の入浴事故の注意喚起ページは読めず不使用",
-      "folder": "posts/rapre/2026-12-03_tubbath",
-      "metricool_ids": [
-        450787449,
-        450787476
-      ]
-    },
-    {
-      "slot": "2026-12-07T20:00:00+09:00",
-      "category": "食事",
-      "theme": "冬の麺類と塩分：食塩の目標量は成人女性1日6.5g未満（食事摂取基準2025年版）、令和7年国民健康・栄養調査で20歳以上女性の平均9.0g・40〜49歳女性8.5g。かけうどん約5.6g・おでん約3.8gの目安、汁を少し残す・カリウムを含む野菜や果物を添える（10-26カルシウム、11-16鉄分とは別の切り口）",
-      "evidence": "厚生労働省「令和7年 国民健康・栄養調査結果の概要」（mhlw.go.jp/content/10900000/001774559.pdf、第2章1. 食塩摂取量の状況：平均9.7g、男性10.6g、女性9.0g、女性40〜49歳8.5g（図8、n=275、図の数値））／農林水産省「食塩の取りすぎに注意」（maff.go.jp/j/syokuiku/minna_navi/topics/topics5_04.html：食事摂取基準2025年版の目標量 成人女性6.5g未満、料理の塩分例（フードガイド（仮称）検討報告書、画像の代替テキスト）、ナトリウムはカリウムと一緒に排出）／参考：令和5年概要（001338334.pdf）女性9.1g・40代女性8.9g。食事摂取基準の原本とWHO推奨値は未読。",
-      "folder": "posts/rapre/2026-12-07_salt",
-      "format": "carousel+story（Instagram＋Facebookページ）",
-      "send_to": "寒い日のお昼を、うどんや麺類で手早く済ませがちな同年代の友人",
-      "keyword": "塩分",
-      "metricool_ids": [
-        456263695,
-        456263702
-      ]
-    },
-    {
-      "slot": "2026-12-10T20:00:00+09:00",
-      "format": "reel+story（Instagram＋Facebookページ）",
-      "category": "カラダの不調",
-      "theme": "夜中の足のつり（こむら返り）と寝る前のストレッチ：週1回以上夜中に足がつる55歳超の80人で、毎晩寝る直前にふくらはぎと太もも裏を6週間のばしたグループは、何もしないグループより足がつる回数が1晩あたり平均1.2回少なく、痛みの強さも10cmの目盛りで平均1.3cm低かった（10-29の肩こりと筋力トレーニング、11-19の腰痛と歩く習慣とは別の切り口：夜間の筋肉のけいれんとストレッチ）",
-      "send_to": "冬の夜中に足がつって目が覚める、と話していた同年代の友人",
-      "keyword": "足がつる",
-      "folder": "posts/rapre/2026-12-10_legcramp",
-      "evidence": "Hallegraeff JM, van der Schans CP, de Ruiter R, de Greef MH. Stretching before sleep reduces the frequency and severity of nocturnal leg cramps in older adults: a randomised trial. J Physiother 2012;58(1):17-22（PEDro 記録 search.pedro.org.au/search-results/record-detail/31037 で確認：55歳超・80人、ふくらはぎと太もも裏を毎晩寝る直前に6週間、対照は特別なストレッチなし、回数の差 1.2回/晩（95%CI 0.6〜1.8）、痛み VAS差 1.3cm（95%CI 0.9〜1.7）、参加者・セラピストは非盲検、評価者は盲検、全員完了）／同著者らの書簡 J Physiother 2014;60(3):174-175（core.ac.uk/download/518778117.pdf で確認：対象は週1回以上夜間に足がつる55歳超、対照の回数 2.4回/晩、盲検化と客観的測定はできなかったと著者が回答、Garrison氏の批判あり）。PubMed の抄録は自動取得が遮られ未読、本文（性別・平均年齢・募集地）は未確認",
-      "metricool_ids": [
-        460633795,
-        460633817
-      ]
-    }
-  ],
-  "past_themes_before_automation": {
-    "カラダケア": [
-      "慢性疲労と筋膜",
-      "冷えと体温",
-      "眼精疲労と自律神経"
-    ],
-    "ボディチューニング": [
-      "骨盤と代謝",
-      "猫背と頭の重さ",
-      "股関節とリンパ・むくみ"
-    ],
-    "お肌ケア": [
-      "ターンオーバー・エストロゲン・乾燥",
-      "UVA・メラノサイト・色素沈着",
-      "コルチゾール・自律神経・セラミド"
-    ],
-    "栄養・腸活": [
-      "腸内フローラ・免疫・セロトニン",
-      "サプリメントの吸収とリーキーガット",
-      "短鎖脂肪酸と代謝"
-    ],
-    "サロン案内": [
-      "概要・理念・メニュー",
-      "来店の流れとカウンセリング",
-      "空間設計と自律神経"
-    ]
+ "rotation": [
+  "美肌",
+  "化粧品",
+  "姿勢",
+  "健康",
+  "食事",
+  "カラダの不調"
+ ],
+ "slots": [
+  "月曜 20:00 カルーセル＋ストーリーズ（新着）",
+  "木曜 20:00 リール＋ストーリーズ（新着）",
+  "金曜 20:00 トライアルリール「40代のカラダ図鑑」＋ストーリーズ（月曜投稿の保存版リマインド）"
+ ],
+ "next_index": 0,
+ "next_slot": "2026-12-14T20:00:00+09:00",
+ "prepared": [],
+ "log": [
+  {
+   "slot": "2026-10-12T08:00:00+09:00",
+   "category": "美肌",
+   "theme": "睡眠の質とお肌のバリア機能",
+   "evidence": "Oyetakin-White et al. 2015, Clin Exp Dermatol 40(1):17-22",
+   "folder": "posts/rapre/2026-10-12_skin",
+   "format": "carousel+reel+story（旧ルール）"
   },
-  "next_format": "carousel",
-  "metrics": [
-    {
-      "note": "2026-01-01〜10-12の25投稿（Metricool）: 保存・シェア・コメントすべて0、投稿経由のフォロー計3。フィードのリーチ27〜109、リールの3秒視聴率7.8〜35.1%、平均視聴1.7〜5.0秒。フォロワー288。新ルールの比較の基準値。"
-    },
-    {
-      "recorded": "2026-10-14",
-      "post": "2026-10-12 08:03 公開（旧ルール・美肌：睡眠とバリア機能）",
-      "carousel": {
-        "reach": 26,
-        "saved": 0,
-        "shares": "取得不可(null)",
-        "comments": 0,
-        "follows": 0
-      },
-      "reel": {
-        "reach": 26,
-        "saved": 0,
-        "shares": 0,
-        "comments": 0,
-        "view_rate_3s": "20.0%",
-        "avg_watch_sec": 4.3,
-        "follows": "リールの項目なし"
-      }
-    },
-    {
-      "recorded": "2026-10-24",
-      "period": "2026-10-17〜10-24朝（週報 automation/weekly-reports/2026-10-24.md）",
-      "followers": {
-        "start_10_17": 287,
-        "latest_10_22": 285,
-        "gained": 0,
-        "lost": 2
-      },
-      "posts": [
-        {
-          "slot": "2026-10-19 20:02",
-          "format": "carousel",
-          "reach": 25,
-          "saved": 0,
-          "shares": "取得不可(null)",
-          "comments": 0,
-          "follows": 0
-        },
-        {
-          "slot": "2026-10-22 20:03",
-          "format": "reel",
-          "reach": 19,
-          "saved": 0,
-          "shares": 0,
-          "comments": 0,
-          "view_rate_3s": "26.3%",
-          "avg_watch_sec": 5.1,
-          "duration_sec": 11.2,
-          "follows": "取得不可"
-        },
-        {
-          "slot": "2026-10-23 20:04",
-          "format": "trial_reel",
-          "reach": 7,
-          "saved": 0,
-          "shares": 0,
-          "comments": 0,
-          "view_rate_3s": "14.3%",
-          "avg_watch_sec": 2.1,
-          "duration_sec": 9.8,
-          "follows": "取得不可",
-          "note": "公開後約13時間の値"
-        }
-      ],
-      "stories": "リーチ・表示は0と返るため取得不可。前送りタップ 10/11/6、離脱 8/4/3、返信 0/1/0（10-19/22/23）",
-      "prev_week_current_values": {
-        "2026-10-12 carousel reach": 31,
-        "2026-10-15 reel": {
-          "reach": 31,
-          "view_rate_3s": "16.1%",
-          "avg_watch_sec": 3.5
-        }
-      }
-    },
-    {
-      "recorded": "2026-10-31",
-      "period": "2026-10-24〜10-31朝（週報 automation/weekly-reports/2026-10-31.md）",
-      "publish_failures": "10-26カルーセル＋ストーリーズ ERROR（Instagram was disconnected）。10-29リールは未公開で10-31 20:00に再予約（PENDING）。10-30ストーリーズ ERROR（media cannot be found）。",
-      "followers": {
-        "start_10_23": 285,
-        "latest_10_29": 283,
-        "gained": 0,
-        "lost": 2
-      },
-      "posts": [
-        {
-          "slot": "2026-10-30 20:04",
-          "format": "trial_reel",
-          "reach": 12,
-          "saved": 0,
-          "shares": 0,
-          "comments": 0,
-          "view_rate_3s": "8.3%",
-          "avg_watch_sec": 1.2,
-          "duration_sec": 9.8,
-          "follows": "取得不可",
-          "note": "公開後約13時間の値"
-        },
-        {
-          "slot": "2026-10-30 13:37",
-          "format": "carousel",
-          "note": "制作外（代表の化粧品案内と見られる）。比較対象外",
-          "reach": 14,
-          "saved": 0,
-          "shares": "取得不可(null)",
-          "comments": 0,
-          "follows": 0
-        }
-      ],
-      "prev_week_7day_values": {
-        "2026-10-19 carousel": {
-          "reach": 27,
-          "saved": 0,
-          "comments": 0,
-          "likes": 2
-        },
-        "2026-10-22 reel": {
-          "reach": 24,
-          "saved": 0,
-          "shares": 0,
-          "comments": 0,
-          "view_rate_3s": "29.2%",
-          "avg_watch_sec": 4.7
-        },
-        "2026-10-23 trial_reel": {
-          "reach": 9,
-          "saved": 0,
-          "shares": 0,
-          "comments": 0,
-          "view_rate_3s": "22.2%",
-          "avg_watch_sec": 3.0
-        }
-      },
-      "stories": "10-24〜10-31の公開0件。参考：IGEV18で10-23のストーリーズのリーチ24"
-    },
-    {
-      "recorded": "2026-11-07",
-      "period": "2026-10-31〜11-07朝（週報 automation/weekly-reports/2026-11-07.md）",
-      "publish_failures": "なし（10-30ストーリーズのERRORは前週報告済み。10-26カルシウムは未公開のまま）",
-      "followers": {
-        "start_10_30": 283,
-        "latest_11_05": 281,
-        "gained": 0,
-        "lost": 2
-      },
-      "posts": [
-        {
-          "slot": "2026-10-30 20:04",
-          "format": "trial_reel",
-          "reach": 12,
-          "saved": 0,
-          "shares": 0,
-          "comments": 0,
-          "view_rate_3s": "8.3%",
-          "avg_watch_sec": 1.2,
-          "duration_sec": 9.8,
-          "follows": "取得不可",
-          "note": "7日後の値"
-        },
-        {
-          "slot": "2026-10-31 20:03",
-          "format": "reel",
-          "reach": 70,
-          "saved": 0,
-          "shares": 0,
-          "comments": 0,
-          "likes": 1,
-          "view_rate_3s": "8.6%",
-          "avg_watch_sec": 2.0,
-          "duration_sec": 11.2,
-          "follows": "取得不可",
-          "note": "10-29分の再予約。約6.5日後の値"
-        },
-        {
-          "slot": "2026-11-02 20:04",
-          "format": "carousel",
-          "reach": 17,
-          "saved": 0,
-          "shares": "取得不可(null)",
-          "comments": 0,
-          "likes": 1,
-          "follows": 0,
-          "note": "約4.5日後の値"
-        },
-        {
-          "slot": "2026-11-05 20:05",
-          "format": "reel",
-          "reach": 16,
-          "saved": 0,
-          "shares": 0,
-          "comments": 0,
-          "likes": 1,
-          "view_rate_3s": "18.7%",
-          "avg_watch_sec": 2.5,
-          "duration_sec": 11.2,
-          "follows": "取得不可",
-          "note": "公開後約13時間の値"
-        },
-        {
-          "slot": "2026-11-06 20:05",
-          "format": "trial_reel",
-          "reach": 62,
-          "saved": 0,
-          "shares": 0,
-          "comments": 0,
-          "view_rate_3s": "4.9%",
-          "avg_watch_sec": 1.2,
-          "duration_sec": 9.8,
-          "follows": "取得不可",
-          "note": "公開後約13時間の値"
-        }
-      ],
-      "stories": "リーチ 10-31 19、11-02 18、11-05 20（11-06は未反映の0）。前送りタップ9/10/10/9、離脱6/4/5/2、返信0",
-      "non_production_reference": "代表の化粧品案内 4本（10-30カルーセル リーチ32、10-31リール 18・3秒44.4%、11-02リール 17・3秒33.3%、11-06 19:55カルーセル 10）。比較対象外",
-      "prev_week_7day_values": {
-        "2026-10-22 reel": {
-          "reach": 24,
-          "view_rate_3s": "28.0%",
-          "avg_watch_sec": 4.5
-        }
-      }
-    },
-    {
-      "recorded": "2026-11-14",
-      "period": "2026-11-07〜11-14朝（週報 automation/weekly-reports/2026-11-14.md）",
-      "publish_failures": "なし（11-09のFacebookのみの重複2件は下書きのまま）",
-      "followers": {
-        "start_11_06": 281,
-        "latest_11_13": 281,
-        "gained": 0,
-        "lost": 0
-      },
-      "posts": [
-        {
-          "slot": "2026-11-09 20:04",
-          "format": "carousel",
-          "reach": 17,
-          "saved": 0,
-          "shares": "取得不可(null)",
-          "comments": 0,
-          "likes": 2,
-          "views": 41,
-          "follows": 0,
-          "note": "約4.5日後の値"
-        },
-        {
-          "slot": "2026-11-12 20:06",
-          "format": "reel",
-          "reach": 18,
-          "saved": 0,
-          "shares": 0,
-          "comments": 0,
-          "likes": 0,
-          "views": 31,
-          "view_rate_3s": "20.0%",
-          "avg_watch_sec": 6.2,
-          "duration_sec": 11.2,
-          "follows": "取得不可",
-          "note": "約1.5日後の値"
-        },
-        {
-          "slot": "2026-11-13 20:04",
-          "format": "trial_reel",
-          "reach": 148,
-          "saved": 0,
-          "shares": 0,
-          "comments": 0,
-          "likes": 0,
-          "views": 156,
-          "view_rate_3s": "2.1%",
-          "avg_watch_sec": 2.2,
-          "duration_sec": 9.8,
-          "follows": "取得不可",
-          "note": "公開後約13時間の値"
-        }
-      ],
-      "prev_week_7day_values": {
-        "2026-11-05 reel": {
-          "reach": 20,
-          "saved": 0,
-          "shares": 0,
-          "comments": 0,
-          "likes": 1,
-          "view_rate_3s": "22.7%",
-          "avg_watch_sec": 2.9
-        },
-        "2026-11-06 trial_reel": {
-          "reach": 67,
-          "saved": 0,
-          "shares": 0,
-          "comments": 0,
-          "view_rate_3s": "4.6%",
-          "avg_watch_sec": 1.1
-        }
-      },
-      "stories": "リーチ 11-06 25、11-09 27、11-12 29、11-13 21。前送りタップ13/11/20/12、離脱3/3/5/4、返信0",
-      "eight_post_check": "新ルールの月曜・木曜の公開が11-12で8本。保存・シェア・コメント1以上は0本。リール5本の3秒視聴率 16.1/29.2/8.6/22.7/20.0%（21%未満が3本）。提案2の判定案（未採用）に当てはめた参考値",
-      "non_production_reference": "代表の化粧品案内 2本（11-06 19:55カルーセル リーチ27、11-12 09:03リール リーチ16・3秒17.6%・平均5.6秒）",
-      "account_reach_daily": "11-12 47、11-13 172（11-15取り直しで確定）",
-      "refetched": "2026-11-15：フォロワー・ストーリーズ・アカウントのリーチを取り直し。投稿単位の値は変化なし"
-    },
-    {
-      "recorded": "2026-11-21",
-      "period": "2026-11-14〜11-21朝（週報 automation/weekly-reports/2026-11-21.md）",
-      "publish_failures": "なし",
-      "followers": {
-        "start_11_13": 281,
-        "latest_11_19": 281,
-        "gained": 1,
-        "lost": "取得不可（11-17に282、11-19に281、11-19の内訳はnull）"
-      },
-      "posts": [
-        {
-          "slot": "2026-11-16 20:00",
-          "format": "carousel",
-          "reach": 18,
-          "saved": 0,
-          "shares": "取得不可(null)",
-          "comments": 0,
-          "likes": 1,
-          "views": 48,
-          "follows": 0,
-          "note": "約4.5日後の値"
-        },
-        {
-          "slot": "2026-11-19 20:00",
-          "format": "reel",
-          "reach": 10,
-          "saved": 0,
-          "shares": 0,
-          "comments": 0,
-          "likes": 1,
-          "views": 21,
-          "view_rate_3s": "18.2%",
-          "avg_watch_sec": 3.9,
-          "duration_sec": 11.2,
-          "follows": "取得不可",
-          "note": "約1.5日後の値"
-        },
-        {
-          "slot": "2026-11-20 20:00",
-          "format": "trial_reel",
-          "reach": 6,
-          "saved": 0,
-          "shares": 0,
-          "comments": 0,
-          "likes": 0,
-          "views": 6,
-          "view_rate_3s": "0.0%",
-          "avg_watch_sec": 1.0,
-          "duration_sec": 9.8,
-          "follows": "取得不可",
-          "note": "公開後約13時間の値"
-        }
-      ],
-      "prev_week_7day_values": {
-        "2026-11-09 carousel": {
-          "reach": 19,
-          "saved": 0,
-          "comments": 0,
-          "likes": 2,
-          "views": 43,
-          "follows": 0
-        },
-        "2026-11-12 reel": {
-          "reach": 20,
-          "saved": 0,
-          "shares": 0,
-          "comments": 0,
-          "views": 35,
-          "view_rate_3s": "22.7%",
-          "avg_watch_sec": 6.4
-        },
-        "2026-11-13 trial_reel": {
-          "reach": 148,
-          "view_rate_3s": "2.1%",
-          "avg_watch_sec": 2.2,
-          "note": "前回取得から変化なし（更新停止の可能性）"
-        }
-      },
-      "stories": "リーチ 11-13 21、11-16 18、11-19 21（11-20は未反映の0）。前送りタップ12/13/9/4、離脱4/4/5/4、返信0",
-      "account_reach_daily": "11-14 4、11-15 3、11-16 25、11-17 7、11-18 14、11-19 28、11-20 22。反応したアカウント計1（11-16）",
-      "non_production_reference": "代表の化粧品案内（11-12リール リーチ20・3秒23.8%・平均5.8秒、11-19カルーセル リーチ19）",
-      "ten_post_check": "新ルールの月曜・木曜の公開が11-19で10本。保存・シェア・コメント1以上は0本"
-    },
-    {
-      "recorded": "2026-11-28",
-      "period": "2026-11-21〜11-28朝（週報 automation/weekly-reports/2026-11-28.md）",
-      "publish_failures": "11-26リール＋ストーリーズ、11-27トライアルリール＋ストーリーズの4件が ERROR「You have reached your Metricool account limit.」（Instagram・Facebookとも未公開）。11月のMetricool経由の公開は11-02〜11-23の20件で、無料プランの月20件の上限と一致（プランは未確認）。",
-      "followers": {
-        "start_11_19": 281,
-        "latest_11_26": 280,
-        "gained": 0,
-        "lost": 1,
-        "note": "11-20に減少1、11-21〜11-26は増減0、11-27は未反映"
-      },
-      "posts": [
-        {
-          "slot": "2026-11-23 20:06",
-          "format": "carousel",
-          "reach": 14,
-          "saved": 0,
-          "shares": "取得不可(null)",
-          "comments": 0,
-          "likes": 0,
-          "views": 49,
-          "follows": 0,
-          "note": "約4.5日後の値"
-        },
-        {
-          "slot": "2026-11-26 20:00",
-          "format": "reel",
-          "note": "未公開（Metricoolの上限）"
-        },
-        {
-          "slot": "2026-11-27 20:00",
-          "format": "trial_reel",
-          "note": "未公開（Metricoolの上限）"
-        }
-      ],
-      "prev_week_7day_values": {
-        "2026-11-16 carousel": {
-          "reach": 19,
-          "saved": 0,
-          "comments": 0,
-          "likes": 1,
-          "views": 50,
-          "follows": 0
-        },
-        "2026-11-19 reel": {
-          "reach": 14,
-          "saved": 0,
-          "shares": 0,
-          "comments": 0,
-          "views": 27,
-          "view_rate_3s": "12.5%",
-          "avg_watch_sec": 3.4,
-          "skip_rate": "87.5%"
-        },
-        "2026-11-20 trial_reel": {
-          "reach": 33,
-          "saved": 1,
-          "shares": 0,
-          "comments": 0,
-          "views": 39,
-          "view_rate_3s": "12.1%",
-          "avg_watch_sec": 3.3,
-          "skip_rate": "87.9%",
-          "note": "新ルール後で初の保存"
-        },
-        "2026-11-13 trial_reel": {
-          "reach": 148,
-          "note": "2週続けて変化なし"
-        }
-      },
-      "stories": "リーチ 11-20 19（前回未反映）、11-23 18。前送りタップ7/14、離脱4/4、返信0",
-      "account_reach_daily": "11-21 36、11-22 25、11-23 34、11-24 9、11-25 8、11-26 12、11-27 3。反応したアカウント計6（11-21 1、11-22 2、11-23 3）",
-      "facebook": "ページのフォロワー 303（11-20）→301（11-26）。11-16・11-23カルーセルともリーチ3・反応0",
-      "non_production_reference": "代表の化粧品案内 カルーセル5本（リーチ13〜26）、リール2本（18・3秒30.0%、19・3秒9.5%）、ストーリーズ2件（25・19）。比較対象外",
-      "eleven_post_check": "新ルールの月曜・木曜の公開が11-23で11本。保存・シェア・コメント1以上は0本（金曜のトライアルリール11-20に保存1）"
-    },
-    {
-      "recorded": "2026-12-05",
-      "period": "2026-11-28〜12-05朝（週報 automation/weekly-reports/2026-12-05.md）",
-      "publish_failures": "11-30カルーセル＋ストーリーズの2件が ERROR「You have reached your Metricool account limit.」（Instagram・Facebookとも未公開）。12-03・12-04の4件は PUBLISHED。12月は公開済み4件で、今の手順のままだと12-24・12-25・12-28・12-31の4枠（8件）が上限超過の計算。",
-      "followers": {
-        "start_11_27": 280,
-        "latest_12_03": 281,
-        "gained": 1,
-        "lost": 0,
-        "note": "11-28に獲得1、11-29〜12-03は増減0、12-04は未反映"
-      },
-      "posts": [
-        {
-          "slot": "2026-11-30 20:00",
-          "format": "carousel",
-          "note": "未公開（Metricoolの上限）"
-        },
-        {
-          "slot": "2026-12-03 20:00",
-          "format": "reel",
-          "category": "健康",
-          "keyword": "湯船",
-          "reach": 46,
-          "saved": 0,
-          "shares": 0,
-          "comments": 0,
-          "likes": 0,
-          "views": 61,
-          "follows": "取得不可",
-          "view_rate_3s": "15.2%",
-          "avg_watch_sec": 3.3,
-          "duration_sec": 11.2,
-          "skip_rate": "84.8%",
-          "note": "約1.5日後の値。Facebookリール再生10"
-        },
-        {
-          "slot": "2026-12-04 20:00",
-          "format": "trial_reel",
-          "category": "カラダ図鑑",
-          "keyword": "聞こえにくい",
-          "reach": 14,
-          "saved": 0,
-          "shares": 0,
-          "comments": 0,
-          "likes": 0,
-          "views": 17,
-          "follows": "取得不可",
-          "view_rate_3s": "18.7%",
-          "avg_watch_sec": 2.0,
-          "duration_sec": 9.8,
-          "skip_rate": "81.3%",
-          "note": "約0.5日後の値"
-        }
-      ],
-      "prev_updates": {
-        "2026-11-16 carousel": {
-          "reach": 19
-        },
-        "2026-11-19 reel": {
-          "reach": 15,
-          "view_rate_3s": "11.8%"
-        },
-        "2026-11-20 trial_reel": {
-          "reach": 33,
-          "saved": 1
-        },
-        "2026-11-23 carousel": {
-          "reach": 14,
-          "saved": 0,
-          "views": 49
-        }
-      },
-      "stories": "12-03 リーチ24・前送り11・離脱5・返信0。12-04 リーチ0（未反映）・前送り5・離脱6",
-      "account_reach_daily": "11-28 6、11-29 13、11-30 7、12-01 7、12-02 17、12-03 72、12-04 33。反応したアカウント計2（12-03 1、12-04 1）",
-      "facebook": "ページのフォロワー 301（増減0）。12-03リール再生10、ほかは取得不可",
-      "non_production_reference": "代表のリール 11-29（リーチ14・3秒42.9%）、12-02（17・47.1%）、カルーセル 12-04（16）。比較対象外",
-      "twelve_post_check": "新ルールの月曜・木曜の公開が12-03で12本。保存・シェア・コメント1以上は0本（金曜のトライアルリール11-20に保存1のみ）"
-    }
+  {
+   "slot": "2026-10-15T20:00:00+09:00",
+   "category": "化粧品",
+   "theme": "日焼け止めの塗る量とSPF（表示値は2mg/cm²での測定）",
+   "evidence": "Ou-Yang H, Stanfield J, Cole C, Appa Y, Rigel D. J Am Acad Dermatol 2012;67(6):1220-7（PubMed 22463921の抄録で確認。被験者数は抄録で未確認）",
+   "folder": "posts/rapre/2026-10-15_sunscreen",
+   "format": "reel+story",
+   "send_to": "毎朝、日焼け止めを手早く薄くのばして出かける友人や同僚",
+   "metricool_ids": [
+    395763216,
+    395763252
+   ]
+  },
+  {
+   "slot": "2026-10-19T20:00:00+09:00",
+   "category": "姿勢",
+   "theme": "スマートフォンを見る姿勢と呼吸機能",
+   "evidence": "Kang 2016; Han 2016 (J Phys Ther Sci); Zafar 2018 (Biomed Res Int)",
+   "folder": "posts/rapre/2026-10-19_posture",
+   "format": "carousel",
+   "send_to": "夕方になると肩が上がり、ため息が増えている同僚や友人",
+   "metricool_ids": [
+    394509443,
+    394509456
+   ],
+   "note": "2026-10-18の実行でMetricoolの予約2件（通常投稿・ストーリーズ、20:00、draftではない）を確認。08:00の旧リールは下書きのまま（公開しない）。5枚目は2026-10-13時点の旧CTA形式のまま公開。"
+  },
+  {
+   "slot": "2026-10-22T20:00:00+09:00",
+   "category": "健康",
+   "theme": "週に120分以上、自然の中で過ごす時間と、健康・満たされている感覚（1回でも分けても同じ傾向）",
+   "evidence": "White MP, Alcock I, Grellier J, et al. Spending at least 120 minutes a week in nature is associated with good health and wellbeing. Sci Rep 2019（s41598-019-44097-3。nature.com本文で確認：英国MENE調査 約2万人、横断研究、女性・男性／65歳以上・未満で同傾向、分け方で差なし、因果は不明）",
+   "folder": "posts/rapre/2026-10-22_nature",
+   "format": "reel+story",
+   "send_to": "平日の疲れから、週末はつい家で過ごしがちな友人",
+   "keyword": "週末の過ごし方",
+   "metricool_ids": [
+    402161428,
+    402161482
+   ],
+   "note": "2026-10-21夜、代表の依頼で作り直し（旧案：座りっぱなしと食後の血糖。医療寄り・対象者が合わない・言葉と見た目が弱い、との判断）。Metricoolの同じ予約2件を差し替え。"
+  },
+  {
+   "slot": "2026-10-26T20:00:00+09:00",
+   "category": "食事",
+   "theme": "カルシウムの推奨量（30〜49歳女性 1日650mg）と、20歳以上女性の平均摂取量（1日494mg）",
+   "evidence": "厚生労働省「日本人の食事摂取基準（2025年版）」策定検討会報告書のカルシウムの表（建帛社刊の転載PDFで確認：女性30〜49歳・50〜64歳 推定平均必要量550・推奨量650・耐容上限量2500mg/日）／公益財団法人長寿科学振興財団 健康長寿ネット「カルシウムの働きと1日の摂取量」（2025-02-19更新）で、令和元年国民健康・栄養調査の女性20歳以上の平均494mg（一般食品から）、骨は約3か月で形成と吸収をくり返し女性は閉経後に骨量が減少、食品の含有量（普通牛乳110mg/100g、いりごま1200mg/100g・大さじ1=9g）を確認。厚労省の調査報告本体（年齢階級別・40代の値）は今回読めず未確認。",
+   "folder": "posts/rapre/2026-10-26_calcium",
+   "format": "carousel+story",
+   "send_to": "朝はコーヒーだけで出かけ、乳製品をあまり口にしない同年代の友人",
+   "keyword": "カルシウム",
+   "metricool_ids": [
+    405589212,
+    405589226
+   ]
+  },
+  {
+   "slot": "2026-10-29T20:00:00+09:00",
+   "category": "カラダの不調",
+   "theme": "女性の自覚症状で最も多い肩こりと、1日2分・週5日・10週間の筋力トレーニングで首や肩の痛みの程度が下がったという報告",
+   "evidence": "厚生労働省「2019年 国民生活基礎調査の概況」（k-tyosa19/dl/04.pdf 本文で確認：女の有訴者率は「肩こり」が最も高く、次いで「腰痛」「手足の関節が痛む」）／Andersen LL, Saervoll CA, Mortensen OS, Poulsen OM, Hannerz H, Zebis MK. Effectiveness of small daily amounts of progressive resistance training for frequent neck/shoulder pain: randomised controlled trial. Pain 2011;152(2):440-446（PMID 21177034。PEDroの記録とucviden.dkの抄録で確認：週30時間以上働く首・肩の痛みがよくある成人198人（女性174人）、ゴムチューブの漸増抵抗トレーニング1日2分または12分・週5日・10週間、対照は週1回の健康情報。痛み0-10で2分群−1.4、12分群−1.9、圧痛も低下。種目の詳細と長期経過は未確認）",
+   "folder": "posts/rapre/2026-10-29_shoulder",
+   "format": "reel+story",
+   "send_to": "「肩こりは昔からだから」と、あきらめ気味に話す友人",
+   "keyword": "肩こり",
+   "metricool_ids": [
+    408801389,
+    408801434
+   ]
+  },
+  {
+   "slot": "2026-11-02T20:00:00+09:00",
+   "category": "美肌",
+   "theme": "冬は夏よりも、洗浄成分へのお肌の反応が大きく、気温の低さと空気中の水分の少なさが強く関わっていた（何もしていないときの水分蒸発量は季節差ほぼなし）",
+   "evidence": "Löffler H, Happle R. Influence of climatic conditions on the irritant patch test with sodium lauryl sulphate. Acta Derm Venereol 2003;83:338-341（medicaljournals.se のPDF本文で確認：18〜60歳の487人〈女性281〉、2000年1月〜2001年12月、前腕に0.5% SLSを48時間貼付しΔTEWLを測定。気温・水蒸気圧・絶対/相対湿度がΔTEWLと相関、冬は夏より反応が大きい、主因は低い環境湿度と結論、相対湿度の寄与は小さい、基礎TEWLに季節差ほぼなし。観察研究・腕のみ・アトピー除外・気象は16km先の観測所）／室内湿度40%の目安：建築物環境衛生管理基準の相対湿度40%以上70%以下（国立保健医療科学院 本間義規 令和7年2月7日 研修資料 mhlw.go.jp/content/10900000/001394369.pdf で確認）",
+   "folder": "posts/rapre/2026-11-02_winterskin",
+   "format": "carousel+story",
+   "send_to": "「冬になると、洗顔のあとにお肌がつっぱる」と話す同年代の友人",
+   "keyword": "冬の乾燥",
+   "metricool_ids": [
+    412820082,
+    412820093
+   ]
+  },
+  {
+   "slot": "2026-11-05T20:00:00+09:00",
+   "category": "化粧品",
+   "theme": "日焼け止めを毎日塗るグループは、好きなときに塗るグループより、4年半後に手の甲のお肌の老化が進んだと判定される割合が24%低かった（塗る量を扱った10-15とは別の切り口：毎日の習慣か否か）",
+   "evidence": "Hughes MCB, Williams GM, Baker P, Green AC. Sunscreen and prevention of skin aging: a randomized trial. Ann Intern Med 2013;158(11):781-790（PMID 23732711。read.qxmd.com の抄録とMDedgeの解説記事で確認：オーストラリア・ナンボーのランダム化比較試験、55歳未満の成人903人、毎日の広域スペクトル日焼け止め群と任意使用群（β-カロテン併用は2×2）、約4.5年、手の甲のレプリカによる皮膚表面微細形状を盲検で評価、毎日群で光老化の増加が24%少ない（相対オッズ0.76、95%CI 0.59-0.98）。限界：欠測あり・検出力が控えめ・色白で日焼けしやすい参加者が9割超。SPF値と塗布部位の規定はこの実行で未確認のため投稿に載せず。共著者名は記憶による補記で、資料上は筆頭著者 Hughes のみ確認）",
+   "folder": "posts/rapre/2026-11-05_dailysunscreen",
+   "format": "reel+story",
+   "send_to": "「日焼け止めは夏だけ」と話す同年代の友人",
+   "keyword": "日焼け止め",
+   "metricool_ids": [
+    416343974,
+    416344002
+   ]
+  },
+  {
+   "slot": "2026-11-09T20:00:00+09:00",
+   "prepared_at": "2026-11-07（土）代表の指示で前倒し制作",
+   "category": "姿勢",
+   "theme": "背すじを伸ばして座った人は、背中を丸めて座った人より、人前でのスピーチ課題で自己評価と気分が高く恐れが少なかった（姿勢と気持ちの関係。10-19の呼吸・過去の骨盤/頭の重さ/股関節とは別の切り口）",
+   "evidence": "Nair S, Sagar M, Sollers J 3rd, Consedine N, Broadbent E. Do slumped and upright postures affect stress responses? A randomized trial. Health Psychol 2015;34(6):632-641. doi:10.1037/hea0000146（PMID 25222091。qigonginstitute.org の抄録転載で確認：74人を背すじを伸ばす／丸める座位に無作為割付、理学療法用テープで保持、カバーストーリーあり、読み課題とTrierの社会的ストレス・スピーチ課題。伸ばした群で自己評価・覚醒・気分が高く恐れが少ない、丸めた群でスピーチの否定的感情語と一人称単数が多い。伸ばした群は脈圧が高い。PubMed本体は取得できず、参加者の性別・年齢・国の詳細は抄録で未確認〈ニュージーランドは著者所属のAuckland大学の記録による〉。PubPeerにコメントがあるが内容は読めず未確認）",
+   "folder": "posts/rapre/2026-11-09_uprightposture",
+   "format": "carousel+story（Instagram＋Facebookページ）",
+   "send_to": "大事な打ち合わせや発表の前に、緊張しやすい同年代の友人",
+   "keyword": "猫背",
+   "metricool_ids": [
+    420325446,
+    420325458
+   ],
+   "note": "2026-11-08 19:50の日曜実行で、Metricoolの予約2件（420325446 通常投稿・420325458 ストーリーズ、20:00、instagram＋facebook、draftではない、PENDING）を確認。Facebookのみの重複2件（420326168・420326164）は下書きのまま（数えない）。前倒し制作（2026-11-07）、Facebook追加（2026-11-08 08:06）。"
+  },
+  {
+   "slot": "2026-11-12T20:00:00+09:00",
+   "category": "健康",
+   "theme": "1日の歩数と亡くなるリスク：60歳未満では1日8,000〜10,000歩あたりで下がり方が横ばい（60歳以上は6,000〜8,000歩）。厚生労働省の成人の目安は1日約8,000歩以上に当たる身体活動（10-22の自然の中で過ごす時間とは別の切り口）",
+   "evidence": "Paluch AE, et al. Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts. Lancet Public Health 2022;7(3):e219-e228（UCL Discovery の本文PDFで確認：47,471人・死亡3,013、歩数計1週間、四分位HR 0.60/0.55/0.47、男女で同傾向、観察研究で因果不明、高所得国中心）／厚生労働省『健康づくりのための身体活動・運動ガイド2023（成人版）』mhlw.go.jp/content/001195866.pdf で確認",
+   "folder": "posts/rapre/2026-11-12_dailysteps",
+   "format": "reel+story",
+   "send_to": "「1万歩なんて無理」と、歩くことをあきらめかけている同年代の友人",
+   "keyword": "ウォーキング",
+   "metricool_ids": [
+    424267174,
+    424267188
+   ],
+   "note": "2026-11-11の実行で予約2件（リール・ストーリーズ、いずれも instagram＋facebook、draftではない）を読み戻して確認。"
+  },
+  {
+   "slot": "2026-11-16T20:00:00+09:00",
+   "prepared_at": "2026-11-15 18:06（日）代表の「再開」の指示で、定時の日曜実行（19:47）より前に制作",
+   "category": "食事",
+   "theme": "鉄分は合わせる飲み物で変わる：パンの食事と一緒に紅茶・コーヒー・ハーブティーを飲むと非ヘム鉄の吸収が50〜90%低下。ビタミンCやたんぱく質は吸収を高める（10-26のカルシウムの推奨量と摂取量とは別の切り口：吸収と組み合わせ）",
+   "evidence": "Hurrell RF, Reddy M, Cook JD. Inhibition of non-haem iron absorption in man by polyphenolic-containing beverages. Br J Nutr 1999;81:289-295（doc.rero.ch の本文PDFで確認：19〜40歳の77人〈男23・女54〉、8つの試験、パンの食事に飲み物を合わせ放射性鉄の赤血球への取り込みで測定。ポリフェノール20〜50mg/杯で50〜70%、100〜400mg/杯で60〜90%低下。紅茶・コーヒーにミルクを加えても影響はほとんどなし。1回の食事での吸収で、長期の鉄の状態は未検討）／健康長寿ネット「鉄の働きと1日の摂取量」（2025-02-26更新）で、吸収率は約15%、ヘム鉄・非ヘム鉄、たんぱく質・ビタミンCで吸収が高まる、タンニン・フィチン酸・シュウ酸で抑えられる、食事摂取基準2025の30〜49歳女性 推奨量 月経あり10.5mg・なし6.0mgを確認／NIH ODS Iron Fact Sheet で、ビタミンCと肉・魚が非ヘム鉄の吸収を高める、月経のある女性は損失が多いことを確認。飲み物を食事から何分離せばよいかは未確認のため投稿に載せず",
+   "folder": "posts/rapre/2026-11-16_iron",
+   "format": "carousel+story（Instagram＋Facebookページ）",
+   "send_to": "ランチを、パンと紅茶やコーヒーで手早く済ませがちな同年代の友人",
+   "keyword": "鉄分",
+   "metricool_ids": [
+    428710435,
+    428710443
+   ],
+   "note": "2026-11-15 18:06に予約2件（通常投稿・ストーリーズ、いずれも instagram＋facebook、20:00、draftではない、PENDING）を読み戻して確認。19:47の日曜実行は、この枠の予約が既にあるため新規生成・再予約は不要。"
+  },
+  {
+   "slot": "2026-11-19T20:00:00+09:00",
+   "prepared_at": "2026-11-16 09:30（月）代表の「進めてください」の指示で、定時の水曜実行より前に制作",
+   "category": "カラダの不調",
+   "theme": "腰痛がおさまったあとの歩く習慣：腰痛がおさまった大人701人で、歩く習慣（週3回から週5回・1回30分以上へ）と理学療法士の面談6回のグループは、次に生活に差し支える腰痛が出るまでの期間の中央値が208日（何もしないグループ112日）（10-29の肩こりと筋力トレーニングとは別の切り口：腰痛の再発と歩くこと）",
+   "evidence": "Pocovi NC, et al. WalkBack RCT. Lancet 2024;404(10448):134-144（PubMed/BVS の抄録で確認：701人、女性81%、平均54歳、HR 0.72、中央値208日 vs 112日、追跡12〜36か月、対照は治療なし、下肢の有害事象は介入群で多い 100 vs 54）／同試験の計画書 BMJ Open 2020;10:e037149（本文で確認：週3回から始め週5回・1回30分以上へ、理学療法士の面談6回〈対面3・電話3〉、参加者は盲検化なし、腰痛がおさまって6か月以内が対象）。国民生活基礎調査2022の女性の有訴者率は1位が腰痛・2位が肩こりと読めたが、10-29の投稿（肩こりが最多）と食い違い、年次の対応を確かめきれなかったため投稿に載せず",
+   "folder": "posts/rapre/2026-11-19_backwalk",
+   "format": "reel+story（Instagram＋Facebookページ）",
+   "send_to": "長く続いた腰痛がやっとおさまって、ほっとしている同年代の友人",
+   "keyword": "腰痛",
+   "metricool_ids": [
+    429443210,
+    429443217
+   ],
+   "note": "2026-11-16 09:30に予約2件（リール・ストーリーズ、いずれも instagram＋facebook、20:00、draftではない、PENDING）を読み戻して確認。水曜の定時実行は、この枠の予約が既にあるため新規生成・再予約は不要。 2026-11-18 19:50の水曜定時実行で、同じ2件（429443210 リール・429443217 ストーリーズ、20:00、instagram＋facebook、draftではない、PENDING）を再確認。新規生成・再予約なし。"
+  },
+  {
+   "slot": "2026-11-23T20:00:00+09:00",
+   "category": "美肌",
+   "theme": "飲む水とお肌の水分：大人のカラダからは1日に約2.5Lの水が出ていき、飲み水の目安は約1.2L。1日約2Lの水を足した30日の研究で、お肌の水分の数値が上がり、もともと飲む量が少なかった人ほど変化が大きかった（10-12の睡眠とバリア機能、11-02の冬の洗浄成分への反応、過去のターンオーバー・UVA・コルチゾールとは別の切り口：内側からの水分）",
+   "evidence": "協会けんぽ 保健師・管理栄養士による健康コラム 2023年7月号（kyoukaikenpo.or.jp/file/R5.7kennkoukoramu.pdf 本文で確認：1日に2.5L失われる〈尿や便1.6L＋呼吸や汗0.9L〉、食事1L・代謝0.3L・残り1.2L、参考に厚生労働省『健康のため水を飲もう』、睡眠前後・入浴前後などのタイミング、一度にたくさん飲むと腎臓に負担、治療中の方は医師に相談）／千葉県営水道『健康を支える「水」』（補給と排出は約2.5L、飲み水1.2L位）／Palma L, Tavares Marques L, Bujan J, Monteiro Rodrigues L. Dietary water affects human skin hydration and biomechanics. Clin Cosmet Investig Dermatol 2015;8:413-421（dovepress本文で確認：22〜34歳の女性49人、4週間、1日約2,000mLを追加、表面・深部の水分が両群で向上し飲水量が少ない群〈<3,200mL/日、n=38〉で有意に大きい、全部位で変化、TEWLは変化なし、対照群・無作為化の記載なし。抄録では水を足したのは『Group 2』と書かれ本文の方法と食い違う点は未解決。厚生労働省の元ページ自体は未読）",
+   "folder": "posts/rapre/2026-11-23_water",
+   "format": "carousel+story（Instagram＋Facebookページ）",
+   "send_to": "デスクでお水をほとんど飲まないまま、夕方を迎えている同僚",
+   "keyword": "水分補給",
+   "metricool_ids": [
+    437449491,
+    437449507
+   ],
+   "note": "2026-11-22 19:50（日）定時実行で予約2件（カルーセル・ストーリーズ、いずれも instagram＋facebook、20:00、draftではない、PENDING）を読み戻して確認。checkerが『乾燥肌』を「肌」表記違反と判定するため keyword を『水分補給』に変更。"
+  },
+  {
+   "slot": "2026-11-26T20:00:00+09:00",
+   "format": "reel+story（Instagram＋Facebookページ）",
+   "category": "化粧品",
+   "theme": "期限表示のない化粧品の理由：製造（輸入）後、適切な保存条件で3年を超えて品質が安定な化粧品は使用期限の記載が不要。ビタミンC（アスコルビン酸）類・酵素を含むもの、3年以内に変化するおそれのあるものは記載が必要。3年は開封前の考え方で、開封後の期限の規定ではない（10-15の塗る量、11-05の毎日塗る習慣とは別の切り口：化粧品の表示と保管）",
+   "send_to": "年末の片づけで、何年も前の化粧品を引き出しから見つけた友人",
+   "keyword": "化粧品の使用期限",
+   "evidence": [
+    "昭和55年厚生省告示第166号（mhlw.go.jp 法令等データベース、令和7年厚生労働省告示第324号で題名改称）",
+    "薬機法第61条第5号（神奈川県・東京都の化粧品表示資料で確認）",
+    "開封後の保管：花王の案内（デイリースポーツ 2023-03-01 記事内の引用）"
+   ],
+   "folder": "posts/rapre/2026-11-26_cosmeticexpiry",
+   "metricool_ids": [
+    441552928,
+    441552949
+   ]
+  },
+  {
+   "slot": "2026-11-30T20:00:00+09:00",
+   "category": "姿勢",
+   "theme": "デスクワークは1時間を超えて続けない：厚生労働省の情報機器作業ガイドラインでは、一連続作業時間が1時間を超えないようにし次の作業までに10〜15分の作業休止、その間に1〜2回の小休止。時折立位を交える、画面の上端は眼の高さかやや下・視距離40cm以上、深く腰かけ背もたれに背をあて足裏全体を床に（10-19の呼吸、11-09の姿勢と気持ち、過去の骨盤/頭の重さ/股関節とは別の切り口：座り続ける時間と作業環境）",
+   "evidence": "厚生労働省『情報機器作業における労働衛生管理のためのガイドライン』（基発0712第3号 令和元年7月12日、一部改正 基発1201第7号 令和3年12月1日）mhlw.go.jp/content/000539604.pdf 本文で確認（作業時間管理・ディスプレイ・作業姿勢・職場体操等の項）。職場の労働衛生管理の目安であり、個人の不調の予防を示す研究ではない旨を投稿に明記。座り続けの研究（PMC6122014）は取得できず不使用",
+   "folder": "posts/rapre/2026-11-30_deskbreak",
+   "format": "carousel+story（Instagram＋Facebookページ）",
+   "send_to": "朝から夕方まで、ほとんど席を立たずに画面に向かっている同僚",
+   "keyword": "デスクワーク",
+   "metricool_ids": [
+    446289821,
+    446289827
+   ],
+   "note": "2026-11-29 19:55の日曜実行で予約2件（通常投稿・ストーリーズ、いずれも instagram＋facebook、20:00、draftではない、PENDING）を読み戻して確認。週報2026-11-28のとおりMetricoolの月20件の上限（12-01リセット）で公開されないおそれあり。"
+  },
+  {
+   "slot": "2026-12-03T20:00:00+09:00",
+   "format": "reel+story（Instagram＋Facebookページ）",
+   "category": "健康",
+   "theme": "湯船につかる習慣と心臓や脳の血管の病気：ほぼ毎日湯船につかる人は週0〜2回の人に比べ、心臓や脳の血管の病気のリスクが約28%低かった（HR0.72）。お湯の温度で好ましい温度ははっきりせず（10-22の自然の中で過ごす時間、11-12の歩数、過去の冷えと体温とは別の切り口：入浴の頻度）",
+   "send_to": "冬でもシャワーだけで済ませている、忙しい同年代の友人や同僚",
+   "keyword": "湯船",
+   "evidence": "Ukai T, Iso H, Yamagishi K, et al. Habitual tub bathing and risks of incident coronary heart disease and stroke. Heart 2020;106(10):732-（heart.bmj.com 本文で確認：JPHC Study Cohort I、1990年に40〜59歳の30,076人、2009年末まで追跡、ほぼ毎日 vs 週0〜2回で総CVD HR0.72〈0.62-0.84〉、脳卒中0.74、CHD0.65、突然死とは関連なし、温度による差なし、自己申告・ベースライン1回のみ・観察研究）。消費者庁の入浴事故の注意喚起ページは読めず不使用",
+   "folder": "posts/rapre/2026-12-03_tubbath",
+   "metricool_ids": [
+    450787449,
+    450787476
+   ]
+  },
+  {
+   "slot": "2026-12-07T20:00:00+09:00",
+   "category": "食事",
+   "theme": "冬の麺類と塩分：食塩の目標量は成人女性1日6.5g未満（食事摂取基準2025年版）、令和7年国民健康・栄養調査で20歳以上女性の平均9.0g・40〜49歳女性8.5g。かけうどん約5.6g・おでん約3.8gの目安、汁を少し残す・カリウムを含む野菜や果物を添える（10-26カルシウム、11-16鉄分とは別の切り口）",
+   "evidence": "厚生労働省「令和7年 国民健康・栄養調査結果の概要」（mhlw.go.jp/content/10900000/001774559.pdf、第2章1. 食塩摂取量の状況：平均9.7g、男性10.6g、女性9.0g、女性40〜49歳8.5g（図8、n=275、図の数値））／農林水産省「食塩の取りすぎに注意」（maff.go.jp/j/syokuiku/minna_navi/topics/topics5_04.html：食事摂取基準2025年版の目標量 成人女性6.5g未満、料理の塩分例（フードガイド（仮称）検討報告書、画像の代替テキスト）、ナトリウムはカリウムと一緒に排出）／参考：令和5年概要（001338334.pdf）女性9.1g・40代女性8.9g。食事摂取基準の原本とWHO推奨値は未読。",
+   "folder": "posts/rapre/2026-12-07_salt",
+   "format": "carousel+story（Instagram＋Facebookページ）",
+   "send_to": "寒い日のお昼を、うどんや麺類で手早く済ませがちな同年代の友人",
+   "keyword": "塩分",
+   "metricool_ids": [
+    456263695,
+    456263702
+   ]
+  },
+  {
+   "slot": "2026-12-10T20:00:00+09:00",
+   "format": "reel+story（Instagram＋Facebookページ）",
+   "category": "カラダの不調",
+   "theme": "夜中の足のつり（こむら返り）と寝る前のストレッチ：週1回以上夜中に足がつる55歳超の80人で、毎晩寝る直前にふくらはぎと太もも裏を6週間のばしたグループは、何もしないグループより足がつる回数が1晩あたり平均1.2回少なく、痛みの強さも10cmの目盛りで平均1.3cm低かった（10-29の肩こりと筋力トレーニング、11-19の腰痛と歩く習慣とは別の切り口：夜間の筋肉のけいれんとストレッチ）",
+   "send_to": "冬の夜中に足がつって目が覚める、と話していた同年代の友人",
+   "keyword": "足がつる",
+   "folder": "posts/rapre/2026-12-10_legcramp",
+   "evidence": "Hallegraeff JM, van der Schans CP, de Ruiter R, de Greef MH. Stretching before sleep reduces the frequency and severity of nocturnal leg cramps in older adults: a randomised trial. J Physiother 2012;58(1):17-22（PEDro 記録 search.pedro.org.au/search-results/record-detail/31037 で確認：55歳超・80人、ふくらはぎと太もも裏を毎晩寝る直前に6週間、対照は特別なストレッチなし、回数の差 1.2回/晩（95%CI 0.6〜1.8）、痛み VAS差 1.3cm（95%CI 0.9〜1.7）、参加者・セラピストは非盲検、評価者は盲検、全員完了）／同著者らの書簡 J Physiother 2014;60(3):174-175（core.ac.uk/download/518778117.pdf で確認：対象は週1回以上夜間に足がつる55歳超、対照の回数 2.4回/晩、盲検化と客観的測定はできなかったと著者が回答、Garrison氏の批判あり）。PubMed の抄録は自動取得が遮られ未読、本文（性別・平均年齢・募集地）は未確認",
+   "metricool_ids": [
+    460633795,
+    460633817
+   ]
+  }
+ ],
+ "past_themes_before_automation": {
+  "カラダケア": [
+   "慢性疲労と筋膜",
+   "冷えと体温",
+   "眼精疲労と自律神経"
   ],
-  "rule_change": "2026-10-13: 紹介を増やす構成へ。月曜20:00カルーセル／木曜20:00リール（7〜12秒）、各ストーリーズは新着のお知らせのみ。タグは主題4＋#ボディチューニング。締めは問い1つ・保存・DM送付・紹介のご案内。2026-11-12頃（8本後）に時刻と型を見直す。 ／2026-10-13追記: 紹介の受け方を「ご紹介者のお名前を添えてDM」に変更。配色をゴールドとホワイトに変更。フォロワー中のお客様は約3割（代表談）のため、line.txt での個別送付を紹介の主な起点とする。 ／2026-10-18: 目的をフォロワー増加とエンゲージメント向上に変更（新規集客は紹介のみ）。7人体制（制作は1回の実行内の工程、分析は土曜の週次分析）。最後のスライド・コマを保存とフォローのカードへ変更、紹介制はキャプション末尾の1文に。金曜20:00にトライアルリールを追加。post.json に keyword（キャプション冒頭80字以内）と brand を必須化。数値の取得は週次分析が担当。",
-  "referrals": [
-    {
-      "note": "代表から伝えられた紹介でのお問い合わせ・ご来店の数だけを記録する。2026-10-13時点で記録なし。"
-    }
+  "ボディチューニング": [
+   "骨盤と代謝",
+   "猫背と頭の重さ",
+   "股関節とリンパ・むくみ"
   ],
-  "next_trial_slot": "2026-12-11T20:00:00+09:00",
-  "discovery_series": "40代のカラダ図鑑 / BODY NOTE（金曜トライアルリール。6カテゴリーの順番とは別枠）",
-  "discovery_log": [
-    {
-      "slot": "2026-10-23T20:00:00+09:00",
-      "format": "trial_reel+story（保存版リマインド：2026-10-19_posture）",
-      "theme": "筋肉の量がはっきり減りはじめるのは40代の終わりごろで、主に下半身",
-      "send_to": "「最近、脚が弱くなった気がする」と話していた同年代の友人",
-      "keyword": "筋肉量",
-      "evidence": "Janssen I, Heymsfield SB, Wang ZM, Ross R. Skeletal muscle mass and distribution in 468 men and women aged 18-88 yr. J Appl Physiol 2000;89:81-88（PMID 10904038。抄録をBioblast/MitoFitの転載で確認：全身MRI、男女468人、絶対量の目立つ減少は50歳前後（fifth decadeの終わり）から、主に下半身。年代の異なる人を比べた研究で縦断ではない。PubMed本体と出版社ページは取得できず）",
-      "folder": "posts/rapre/2026-10-23_muscle",
-      "metricool_ids": [
-        403022716,
-        403022744
-      ]
-    },
-    {
-      "slot": "2026-10-30T20:00:00+09:00",
-      "format": "trial_reel+story（保存版リマインド：2026-10-26_calcium）",
-      "theme": "1日に使うエネルギー（代謝）は、カラダの大きさや筋肉などの量をそろえて比べると20〜60歳でほぼ一定で、ゆるやかに下がるのは60歳以降",
-      "send_to": "「40代になって代謝が落ちたから」と話す同年代の友人",
-      "keyword": "代謝",
-      "evidence": "Pontzer H, Yamada Y, Sagayama H, et al.; IAEA DLW Database Consortium. Daily energy expenditure through the human life course. Science 2021;373(6556). doi:10.1126/science.abe5017（LJMU Research Onlineの書誌・抄録で確認：二重標識水法による1日の総エネルギー消費、生後8日〜95歳の男女、除脂肪量で調整すると20〜60歳で安定し60歳以降に低下。29か国・60歳以降は年0.7%程度の低下はGEN（Genetic Engineering & Biotechnology News）の記事で確認。参加者数は資料間で表記が異なるため投稿に載せず。横断データで、除脂肪量を調整した値である点を明記）",
-      "folder": "posts/rapre/2026-10-30_metabolism",
-      "metricool_ids": [
-        409929766,
-        409929789
-      ]
-    },
-    {
-      "slot": "2026-11-06T20:00:00+09:00",
-      "format": "trial_reel+story（保存版リマインド：2026-11-02_winterskin）",
-      "theme": "手元の文字が見えにくくなるのは、目の中のレンズ（水晶体）が硬く柔軟性を失うためで、年齢による自然な変化として多くは45歳を過ぎたころから誰にでも起こる",
-      "send_to": "スマートフォンを少し離して文字を読むようになった同年代の友人",
-      "keyword": "老眼",
-      "evidence": "National Eye Institute (NIH)「Presbyopia」nei.nih.gov のページ本文で確認：老視は誰にでも起こり通常45歳以降、水晶体が硬く柔軟性を失いピントが合わなくなる、正常な加齢変化、症状に読み物を遠ざける、初期は明るい照明や大きな文字で対応／日本眼科医会 第28回日本眼科記者懇談会 報道用資料（杏林大学 山田昌和「アイフレイル」2024-09-03、gankaikai.or.jp PDF）で、加齢による代表的な目の変化として水晶体の硬化・調節力の低下を確認。調節力の数値と日本人の発症年齢の統計は未確認のため投稿に載せず。水晶体の語はcheck.mjsの「体」表記規則に当たるため「目の中のレンズ」と表記。",
-      "folder": "posts/rapre/2026-11-06_nearvision",
-      "metricool_ids": [
-        417577627,
-        417577647
-      ]
-    },
-    {
-      "slot": "2026-11-13T20:00:00+09:00",
-      "format": "trial_reel+story（保存版リマインド：2026-11-09_uprightposture。ストーリーズは instagram＋facebook）",
-      "theme": "眠りについたあとに目が覚めている時間（中途覚醒）は、30歳ごろから10年ごとに約10分ずつ長くなる。深い眠りの割合もゆるやかに減る（10-12の睡眠とお肌のバリア機能とは別の切り口：年齢と眠りの構造）",
-      "send_to": "「最近、夜中に目が覚めるようになった」と話す同年代の友人",
-      "keyword": "夜中に目が覚める",
-      "evidence": "Ohayon MM, Carskadon MA, Guilleminault C, Vitiello MV. Meta-analysis of quantitative sleep parameters from childhood to old age in healthy individuals. Sleep 2004;27(7):1255-1273（PMID 15586779。med.upenn.edu 掲載の本文PDFで確認：65研究・5〜102歳の健康な3,577人、終夜ポリソムノグラフィーまたはアクチグラフィー。成人で総睡眠時間・睡眠効率・徐波睡眠の割合が年齢とともに低下、WASOは増加。本文「WASO consistently increased about 10 minutes per decade of age from 30 years」。性別の解析で関連は男女ほぼ同じ。対象のスクリーニングの質で効果量が変わると著者が記載。記述的な研究のまとめで縦断ではない。PubMedのページ本体は取得できず）／参考：健康長寿ネット「高齢者の睡眠」（2023-03-08更新）で、加齢により深いノンレム睡眠が減り途中覚醒が増え眠りが浅くなる旨を確認",
-      "folder": "posts/rapre/2026-11-13_nightwaking",
-      "metricool_ids": [
-        425517338,
-        425517355
-      ],
-      "note": "2026-11-12 19:53の木曜実行で予約2件（トライアルリール instagram のみ・ストーリーズ instagram＋facebook、20:00、draftではない、PENDING）を読み戻して確認。"
-    },
-    {
-      "slot": "2026-11-20T20:00:00+09:00",
-      "format": "trial_reel+story（保存版リマインド：2026-11-16_iron。ストーリーズは instagram＋facebook）",
-      "theme": "更年期は閉経（月経が1年間ない状態）をはさんだ前後5年ずつ、約10年の期間。閉経の平均年齢は50.5歳で、平均にあてはめると45歳ごろから更年期に入る計算。女性ホルモンが大きく減る時期で、不調の出方は人それぞれ（過去のお肌ケア『ターンオーバー・エストロゲン・乾燥』とは別の切り口：ライフステージの時期の目安）",
-      "send_to": "「最近、なんだか調子が前と違う」と話す同年代の友人",
-      "keyword": "更年期",
-      "evidence": "スマート・ライフ・プロジェクト（厚生労働省 健康日本21アクション支援システム）女性の健康週間ページ kennet.mhlw.go.jp/slp/event/womens_health/2022/page2.html の本文で確認：閉経（1年間月経がない状態）の平均年齢は50.5歳、閉経を挟んだ前後10年を更年期、女性ホルモン分泌の低下による身体的・精神的症状、個人差が大きい（更新日の記載なし）／厚生労働省「働く女性の心とからだの応援サイト」専門家コラム（星野寛美 産婦人科医）bosei-navi.mhlw.go.jp/health/column-21.html の本文で確認：更年期は閉経の前後それぞれ5年間・計10年間、女性ホルモンが急激に減少し不調が現れやすい、不調はさまざま、婦人科で相談を（掲載日の記載なし）。『45歳ごろ』は平均50.5歳から5年を引いた計算で、統計値ではないと明記。",
-      "folder": "posts/rapre/2026-11-20_menopause",
-      "metricool_ids": [
-        434047276,
-        434047293
-      ],
-      "note": "2026-11-19 19:56の木曜実行で予約2件（トライアルリール instagram のみ・shareTrialAutomatically=false、ストーリーズ instagram＋facebook、20:00、draftではない、PENDING）を読み戻して確認。"
-    },
-    {
-      "slot": "2026-11-27T20:00:00+09:00",
-      "format": "trial_reel+story（保存版リマインド：2026-11-23_water。ストーリーズは instagram＋facebook）",
-      "theme": "「50歳で半分の人が、髪の半分以上が白髪」という通説に対し、世界調査では50歳で髪の半分以上が白髪の人は6〜23%。地域・生まれつきの髪の色で差があり、アジア系・アフリカ系は同年代のヨーロッパ系より少なめ（過去テーマに髪・白髪はなし：見た目の年齢変化の実際の割合）",
-      "send_to": "「白髪が増えてきた」と気にしている同年代の友人",
-      "keyword": "白髪",
-      "evidence": "Panhard S, Lozano I, Loussouarn G. Greying of the human hair: a worldwide survey, revisiting the '50' rule of thumb. Br J Dermatol 2012;167(4):865-873. doi:10.1111/j.1365-2133.2012.11095.x（書誌は ouci.dntb.gov.ua で確認、抄録は同ページに無し）／Cosmetics Design Europe 2012-10-02の記事で確認：L'Oréalの研究、健康な男女4,192人、専門家が標準見本と比較して判定、50歳で半分以上が白髪の人は世界で6〜23%（地域と生まれつきの髪の色による）、アジア系・アフリカ系は同年代のヨーロッパ系より少ない、45〜65歳の74%に白髪／Acer E ほか An Bras Dermatol 2020;95(4):439-446（PMC7335883 本文）で、Panhardらが6〜23%と報告した旨を確認。限界：横断調査、目視判定、化粧品会社による研究。Panhard本文・抄録は直接読めていない。",
-      "folder": "posts/rapre/2026-11-27_greyhair",
-      "metricool_ids": [
-        442937465,
-        442937480
-      ],
-      "note": "2026-11-26 19:52の木曜実行で予約2件（トライアルリール instagram のみ・shareTrialAutomatically=false、ストーリーズ instagram＋facebook、20:00、draftではない、PENDING）を読み戻して確認。"
-    },
-    {
-      "slot": "2026-12-04T20:00:00+09:00",
-      "prepared_at": "2026-12-03 09:30（木）代表の「進めます」の指示で、定時の木曜実行より前に制作",
-      "format": "trial_reel+story（保存版リマインド：2026-11-23_water。11-30のカルーセルはMetricoolの月20件の上限で未公開のため直近の公開済みカルーセルを使用。ストーリーズは instagram＋facebook）",
-      "theme": "聞こえの変化は40代から：厚生労働省のページでは、一般的に40歳代から聴力が低下する傾向があると言われ、65歳を超えると聞こえにくさを感じる人が急激に増え、75歳以上では約半数が聞こえにくさを感じているとも言われている（過去テーマに聴覚はなし。11-06の手元の見えにくさとは別の感覚）",
-      "send_to": "「最近テレビの音が大きくなった」と話している同年代の友人",
-      "keyword": "聞こえにくい",
-      "evidence": "厚生労働省「『聞こえにくさ』感じていませんか？」（mhlw.go.jp/nanntyou/aging.html 本文で確認。協力：日本耳鼻咽喉科頭頸部外科学会。日付表示なし）：「一般的に40歳代から聴力が低下する傾向があると言われており、65歳を超えると、聞こえにくさを感じる人が急激に増え」、75歳以上は約半数が聞こえにくさを感じているとも、聞こえにくさを感じたら耳鼻咽喉科を受診、大音量を避ける等。限界：一般的な傾向の紹介で、個別の研究データは示されていない。「高い音から」は同ページに記述がなく不使用",
-      "folder": "posts/rapre/2026-12-04_hearing",
-      "metricool_ids": [
-        451836467,
-        451836479
-      ],
-      "note": "2026-12-03 09:31 予約2件（トライアルリール instagram のみ・shareTrialAutomatically=false、ストーリーズ instagram＋facebook、20:00、draftではない、PENDING）を読み戻して確認。 2026-12-03 19:50の定時木曜実行でも2件（20:00、draftではない、PENDING、トライアルリール shareTrialAutomatically=false）を再確認。"
-    }
+  "お肌ケア": [
+   "ターンオーバー・エストロゲン・乾燥",
+   "UVA・メラノサイト・色素沈着",
+   "コルチゾール・自律神経・セラミド"
+  ],
+  "栄養・腸活": [
+   "腸内フローラ・免疫・セロトニン",
+   "サプリメントの吸収とリーキーガット",
+   "短鎖脂肪酸と代謝"
+  ],
+  "サロン案内": [
+   "概要・理念・メニュー",
+   "来店の流れとカウンセリング",
+   "空間設計と自律神経"
   ]
+ },
+ "next_format": "carousel",
+ "metrics": [
+  {
+   "note": "2026-01-01〜10-12の25投稿（Metricool）: 保存・シェア・コメントすべて0、投稿経由のフォロー計3。フィードのリーチ27〜109、リールの3秒視聴率7.8〜35.1%、平均視聴1.7〜5.0秒。フォロワー288。新ルールの比較の基準値。"
+  },
+  {
+   "recorded": "2026-10-14",
+   "post": "2026-10-12 08:03 公開（旧ルール・美肌：睡眠とバリア機能）",
+   "carousel": {
+    "reach": 26,
+    "saved": 0,
+    "shares": "取得不可(null)",
+    "comments": 0,
+    "follows": 0
+   },
+   "reel": {
+    "reach": 26,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "view_rate_3s": "20.0%",
+    "avg_watch_sec": 4.3,
+    "follows": "リールの項目なし"
+   }
+  },
+  {
+   "recorded": "2026-10-24",
+   "period": "2026-10-17〜10-24朝（週報 automation/weekly-reports/2026-10-24.md）",
+   "followers": {
+    "start_10_17": 287,
+    "latest_10_22": 285,
+    "gained": 0,
+    "lost": 2
+   },
+   "posts": [
+    {
+     "slot": "2026-10-19 20:02",
+     "format": "carousel",
+     "reach": 25,
+     "saved": 0,
+     "shares": "取得不可(null)",
+     "comments": 0,
+     "follows": 0
+    },
+    {
+     "slot": "2026-10-22 20:03",
+     "format": "reel",
+     "reach": 19,
+     "saved": 0,
+     "shares": 0,
+     "comments": 0,
+     "view_rate_3s": "26.3%",
+     "avg_watch_sec": 5.1,
+     "duration_sec": 11.2,
+     "follows": "取得不可"
+    },
+    {
+     "slot": "2026-10-23 20:04",
+     "format": "trial_reel",
+     "reach": 7,
+     "saved": 0,
+     "shares": 0,
+     "comments": 0,
+     "view_rate_3s": "14.3%",
+     "avg_watch_sec": 2.1,
+     "duration_sec": 9.8,
+     "follows": "取得不可",
+     "note": "公開後約13時間の値"
+    }
+   ],
+   "stories": "リーチ・表示は0と返るため取得不可。前送りタップ 10/11/6、離脱 8/4/3、返信 0/1/0（10-19/22/23）",
+   "prev_week_current_values": {
+    "2026-10-12 carousel reach": 31,
+    "2026-10-15 reel": {
+     "reach": 31,
+     "view_rate_3s": "16.1%",
+     "avg_watch_sec": 3.5
+    }
+   }
+  },
+  {
+   "recorded": "2026-10-31",
+   "period": "2026-10-24〜10-31朝（週報 automation/weekly-reports/2026-10-31.md）",
+   "publish_failures": "10-26カルーセル＋ストーリーズ ERROR（Instagram was disconnected）。10-29リールは未公開で10-31 20:00に再予約（PENDING）。10-30ストーリーズ ERROR（media cannot be found）。",
+   "followers": {
+    "start_10_23": 285,
+    "latest_10_29": 283,
+    "gained": 0,
+    "lost": 2
+   },
+   "posts": [
+    {
+     "slot": "2026-10-30 20:04",
+     "format": "trial_reel",
+     "reach": 12,
+     "saved": 0,
+     "shares": 0,
+     "comments": 0,
+     "view_rate_3s": "8.3%",
+     "avg_watch_sec": 1.2,
+     "duration_sec": 9.8,
+     "follows": "取得不可",
+     "note": "公開後約13時間の値"
+    },
+    {
+     "slot": "2026-10-30 13:37",
+     "format": "carousel",
+     "note": "制作外（代表の化粧品案内と見られる）。比較対象外",
+     "reach": 14,
+     "saved": 0,
+     "shares": "取得不可(null)",
+     "comments": 0,
+     "follows": 0
+    }
+   ],
+   "prev_week_7day_values": {
+    "2026-10-19 carousel": {
+     "reach": 27,
+     "saved": 0,
+     "comments": 0,
+     "likes": 2
+    },
+    "2026-10-22 reel": {
+     "reach": 24,
+     "saved": 0,
+     "shares": 0,
+     "comments": 0,
+     "view_rate_3s": "29.2%",
+     "avg_watch_sec": 4.7
+    },
+    "2026-10-23 trial_reel": {
+     "reach": 9,
+     "saved": 0,
+     "shares": 0,
+     "comments": 0,
+     "view_rate_3s": "22.2%",
+     "avg_watch_sec": 3.0
+    }
+   },
+   "stories": "10-24〜10-31の公開0件。参考：IGEV18で10-23のストーリーズのリーチ24"
+  },
+  {
+   "recorded": "2026-11-07",
+   "period": "2026-10-31〜11-07朝（週報 automation/weekly-reports/2026-11-07.md）",
+   "publish_failures": "なし（10-30ストーリーズのERRORは前週報告済み。10-26カルシウムは未公開のまま）",
+   "followers": {
+    "start_10_30": 283,
+    "latest_11_05": 281,
+    "gained": 0,
+    "lost": 2
+   },
+   "posts": [
+    {
+     "slot": "2026-10-30 20:04",
+     "format": "trial_reel",
+     "reach": 12,
+     "saved": 0,
+     "shares": 0,
+     "comments": 0,
+     "view_rate_3s": "8.3%",
+     "avg_watch_sec": 1.2,
+     "duration_sec": 9.8,
+     "follows": "取得不可",
+     "note": "7日後の値"
+    },
+    {
+     "slot": "2026-10-31 20:03",
+     "format": "reel",
+     "reach": 70,
+     "saved": 0,
+     "shares": 0,
+     "comments": 0,
+     "likes": 1,
+     "view_rate_3s": "8.6%",
+     "avg_watch_sec": 2.0,
+     "duration_sec": 11.2,
+     "follows": "取得不可",
+     "note": "10-29分の再予約。約6.5日後の値"
+    },
+    {
+     "slot": "2026-11-02 20:04",
+     "format": "carousel",
+     "reach": 17,
+     "saved": 0,
+     "shares": "取得不可(null)",
+     "comments": 0,
+     "likes": 1,
+     "follows": 0,
+     "note": "約4.5日後の値"
+    },
+    {
+     "slot": "2026-11-05 20:05",
+     "format": "reel",
+     "reach": 16,
+     "saved": 0,
+     "shares": 0,
+     "comments": 0,
+     "likes": 1,
+     "view_rate_3s": "18.7%",
+     "avg_watch_sec": 2.5,
+     "duration_sec": 11.2,
+     "follows": "取得不可",
+     "note": "公開後約13時間の値"
+    },
+    {
+     "slot": "2026-11-06 20:05",
+     "format": "trial_reel",
+     "reach": 62,
+     "saved": 0,
+     "shares": 0,
+     "comments": 0,
+     "view_rate_3s": "4.9%",
+     "avg_watch_sec": 1.2,
+     "duration_sec": 9.8,
+     "follows": "取得不可",
+     "note": "公開後約13時間の値"
+    }
+   ],
+   "stories": "リーチ 10-31 19、11-02 18、11-05 20（11-06は未反映の0）。前送りタップ9/10/10/9、離脱6/4/5/2、返信0",
+   "non_production_reference": "代表の化粧品案内 4本（10-30カルーセル リーチ32、10-31リール 18・3秒44.4%、11-02リール 17・3秒33.3%、11-06 19:55カルーセル 10）。比較対象外",
+   "prev_week_7day_values": {
+    "2026-10-22 reel": {
+     "reach": 24,
+     "view_rate_3s": "28.0%",
+     "avg_watch_sec": 4.5
+    }
+   }
+  },
+  {
+   "recorded": "2026-11-14",
+   "period": "2026-11-07〜11-14朝（週報 automation/weekly-reports/2026-11-14.md）",
+   "publish_failures": "なし（11-09のFacebookのみの重複2件は下書きのまま）",
+   "followers": {
+    "start_11_06": 281,
+    "latest_11_13": 281,
+    "gained": 0,
+    "lost": 0
+   },
+   "posts": [
+    {
+     "slot": "2026-11-09 20:04",
+     "format": "carousel",
+     "reach": 17,
+     "saved": 0,
+     "shares": "取得不可(null)",
+     "comments": 0,
+     "likes": 2,
+     "views": 41,
+     "follows": 0,
+     "note": "約4.5日後の値"
+    },
+    {
+     "slot": "2026-11-12 20:06",
+     "format": "reel",
+     "reach": 18,
+     "saved": 0,
+     "shares": 0,
+     "comments": 0,
+     "likes": 0,
+     "views": 31,
+     "view_rate_3s": "20.0%",
+     "avg_watch_sec": 6.2,
+     "duration_sec": 11.2,
+     "follows": "取得不可",
+     "note": "約1.5日後の値"
+    },
+    {
+     "slot": "2026-11-13 20:04",
+     "format": "trial_reel",
+     "reach": 148,
+     "saved": 0,
+     "shares": 0,
+     "comments": 0,
+     "likes": 0,
+     "views": 156,
+     "view_rate_3s": "2.1%",
+     "avg_watch_sec": 2.2,
+     "duration_sec": 9.8,
+     "follows": "取得不可",
+     "note": "公開後約13時間の値"
+    }
+   ],
+   "prev_week_7day_values": {
+    "2026-11-05 reel": {
+     "reach": 20,
+     "saved": 0,
+     "shares": 0,
+     "comments": 0,
+     "likes": 1,
+     "view_rate_3s": "22.7%",
+     "avg_watch_sec": 2.9
+    },
+    "2026-11-06 trial_reel": {
+     "reach": 67,
+     "saved": 0,
+     "shares": 0,
+     "comments": 0,
+     "view_rate_3s": "4.6%",
+     "avg_watch_sec": 1.1
+    }
+   },
+   "stories": "リーチ 11-06 25、11-09 27、11-12 29、11-13 21。前送りタップ13/11/20/12、離脱3/3/5/4、返信0",
+   "eight_post_check": "新ルールの月曜・木曜の公開が11-12で8本。保存・シェア・コメント1以上は0本。リール5本の3秒視聴率 16.1/29.2/8.6/22.7/20.0%（21%未満が3本）。提案2の判定案（未採用）に当てはめた参考値",
+   "non_production_reference": "代表の化粧品案内 2本（11-06 19:55カルーセル リーチ27、11-12 09:03リール リーチ16・3秒17.6%・平均5.6秒）",
+   "account_reach_daily": "11-12 47、11-13 172（11-15取り直しで確定）",
+   "refetched": "2026-11-15：フォロワー・ストーリーズ・アカウントのリーチを取り直し。投稿単位の値は変化なし"
+  },
+  {
+   "recorded": "2026-11-21",
+   "period": "2026-11-14〜11-21朝（週報 automation/weekly-reports/2026-11-21.md）",
+   "publish_failures": "なし",
+   "followers": {
+    "start_11_13": 281,
+    "latest_11_19": 281,
+    "gained": 1,
+    "lost": "取得不可（11-17に282、11-19に281、11-19の内訳はnull）"
+   },
+   "posts": [
+    {
+     "slot": "2026-11-16 20:00",
+     "format": "carousel",
+     "reach": 18,
+     "saved": 0,
+     "shares": "取得不可(null)",
+     "comments": 0,
+     "likes": 1,
+     "views": 48,
+     "follows": 0,
+     "note": "約4.5日後の値"
+    },
+    {
+     "slot": "2026-11-19 20:00",
+     "format": "reel",
+     "reach": 10,
+     "saved": 0,
+     "shares": 0,
+     "comments": 0,
+     "likes": 1,
+     "views": 21,
+     "view_rate_3s": "18.2%",
+     "avg_watch_sec": 3.9,
+     "duration_sec": 11.2,
+     "follows": "取得不可",
+     "note": "約1.5日後の値"
+    },
+    {
+     "slot": "2026-11-20 20:00",
+     "format": "trial_reel",
+     "reach": 6,
+     "saved": 0,
+     "shares": 0,
+     "comments": 0,
+     "likes": 0,
+     "views": 6,
+     "view_rate_3s": "0.0%",
+     "avg_watch_sec": 1.0,
+     "duration_sec": 9.8,
+     "follows": "取得不可",
+     "note": "公開後約13時間の値"
+    }
+   ],
+   "prev_week_7day_values": {
+    "2026-11-09 carousel": {
+     "reach": 19,
+     "saved": 0,
+     "comments": 0,
+     "likes": 2,
+     "views": 43,
+     "follows": 0
+    },
+    "2026-11-12 reel": {
+     "reach": 20,
+     "saved": 0,
+     "shares": 0,
+     "comments": 0,
+     "views": 35,
+     "view_rate_3s": "22.7%",
+     "avg_watch_sec": 6.4
+    },
+    "2026-11-13 trial_reel": {
+     "reach": 148,
+     "view_rate_3s": "2.1%",
+     "avg_watch_sec": 2.2,
+     "note": "前回取得から変化なし（更新停止の可能性）"
+    }
+   },
+   "stories": "リーチ 11-13 21、11-16 18、11-19 21（11-20は未反映の0）。前送りタップ12/13/9/4、離脱4/4/5/4、返信0",
+   "account_reach_daily": "11-14 4、11-15 3、11-16 25、11-17 7、11-18 14、11-19 28、11-20 22。反応したアカウント計1（11-16）",
+   "non_production_reference": "代表の化粧品案内（11-12リール リーチ20・3秒23.8%・平均5.8秒、11-19カルーセル リーチ19）",
+   "ten_post_check": "新ルールの月曜・木曜の公開が11-19で10本。保存・シェア・コメント1以上は0本"
+  },
+  {
+   "recorded": "2026-11-28",
+   "period": "2026-11-21〜11-28朝（週報 automation/weekly-reports/2026-11-28.md）",
+   "publish_failures": "11-26リール＋ストーリーズ、11-27トライアルリール＋ストーリーズの4件が ERROR「You have reached your Metricool account limit.」（Instagram・Facebookとも未公開）。11月のMetricool経由の公開は11-02〜11-23の20件で、無料プランの月20件の上限と一致（プランは未確認）。",
+   "followers": {
+    "start_11_19": 281,
+    "latest_11_26": 280,
+    "gained": 0,
+    "lost": 1,
+    "note": "11-20に減少1、11-21〜11-26は増減0、11-27は未反映"
+   },
+   "posts": [
+    {
+     "slot": "2026-11-23 20:06",
+     "format": "carousel",
+     "reach": 14,
+     "saved": 0,
+     "shares": "取得不可(null)",
+     "comments": 0,
+     "likes": 0,
+     "views": 49,
+     "follows": 0,
+     "note": "約4.5日後の値"
+    },
+    {
+     "slot": "2026-11-26 20:00",
+     "format": "reel",
+     "note": "未公開（Metricoolの上限）"
+    },
+    {
+     "slot": "2026-11-27 20:00",
+     "format": "trial_reel",
+     "note": "未公開（Metricoolの上限）"
+    }
+   ],
+   "prev_week_7day_values": {
+    "2026-11-16 carousel": {
+     "reach": 19,
+     "saved": 0,
+     "comments": 0,
+     "likes": 1,
+     "views": 50,
+     "follows": 0
+    },
+    "2026-11-19 reel": {
+     "reach": 14,
+     "saved": 0,
+     "shares": 0,
+     "comments": 0,
+     "views": 27,
+     "view_rate_3s": "12.5%",
+     "avg_watch_sec": 3.4,
+     "skip_rate": "87.5%"
+    },
+    "2026-11-20 trial_reel": {
+     "reach": 33,
+     "saved": 1,
+     "shares": 0,
+     "comments": 0,
+     "views": 39,
+     "view_rate_3s": "12.1%",
+     "avg_watch_sec": 3.3,
+     "skip_rate": "87.9%",
+     "note": "新ルール後で初の保存"
+    },
+    "2026-11-13 trial_reel": {
+     "reach": 148,
+     "note": "2週続けて変化なし"
+    }
+   },
+   "stories": "リーチ 11-20 19（前回未反映）、11-23 18。前送りタップ7/14、離脱4/4、返信0",
+   "account_reach_daily": "11-21 36、11-22 25、11-23 34、11-24 9、11-25 8、11-26 12、11-27 3。反応したアカウント計6（11-21 1、11-22 2、11-23 3）",
+   "facebook": "ページのフォロワー 303（11-20）→301（11-26）。11-16・11-23カルーセルともリーチ3・反応0",
+   "non_production_reference": "代表の化粧品案内 カルーセル5本（リーチ13〜26）、リール2本（18・3秒30.0%、19・3秒9.5%）、ストーリーズ2件（25・19）。比較対象外",
+   "eleven_post_check": "新ルールの月曜・木曜の公開が11-23で11本。保存・シェア・コメント1以上は0本（金曜のトライアルリール11-20に保存1）"
+  },
+  {
+   "recorded": "2026-12-05",
+   "period": "2026-11-28〜12-05朝（週報 automation/weekly-reports/2026-12-05.md）",
+   "publish_failures": "11-30カルーセル＋ストーリーズの2件が ERROR「You have reached your Metricool account limit.」（Instagram・Facebookとも未公開）。12-03・12-04の4件は PUBLISHED。12月は公開済み4件で、今の手順のままだと12-24・12-25・12-28・12-31の4枠（8件）が上限超過の計算。",
+   "followers": {
+    "start_11_27": 280,
+    "latest_12_03": 281,
+    "gained": 1,
+    "lost": 0,
+    "note": "11-28に獲得1、11-29〜12-03は増減0、12-04は未反映"
+   },
+   "posts": [
+    {
+     "slot": "2026-11-30 20:00",
+     "format": "carousel",
+     "note": "未公開（Metricoolの上限）"
+    },
+    {
+     "slot": "2026-12-03 20:00",
+     "format": "reel",
+     "category": "健康",
+     "keyword": "湯船",
+     "reach": 46,
+     "saved": 0,
+     "shares": 0,
+     "comments": 0,
+     "likes": 0,
+     "views": 61,
+     "follows": "取得不可",
+     "view_rate_3s": "15.2%",
+     "avg_watch_sec": 3.3,
+     "duration_sec": 11.2,
+     "skip_rate": "84.8%",
+     "note": "約1.5日後の値。Facebookリール再生10"
+    },
+    {
+     "slot": "2026-12-04 20:00",
+     "format": "trial_reel",
+     "category": "カラダ図鑑",
+     "keyword": "聞こえにくい",
+     "reach": 14,
+     "saved": 0,
+     "shares": 0,
+     "comments": 0,
+     "likes": 0,
+     "views": 17,
+     "follows": "取得不可",
+     "view_rate_3s": "18.7%",
+     "avg_watch_sec": 2.0,
+     "duration_sec": 9.8,
+     "skip_rate": "81.3%",
+     "note": "約0.5日後の値"
+    }
+   ],
+   "prev_updates": {
+    "2026-11-16 carousel": {
+     "reach": 19
+    },
+    "2026-11-19 reel": {
+     "reach": 15,
+     "view_rate_3s": "11.8%"
+    },
+    "2026-11-20 trial_reel": {
+     "reach": 33,
+     "saved": 1
+    },
+    "2026-11-23 carousel": {
+     "reach": 14,
+     "saved": 0,
+     "views": 49
+    }
+   },
+   "stories": "12-03 リーチ24・前送り11・離脱5・返信0。12-04 リーチ0（未反映）・前送り5・離脱6",
+   "account_reach_daily": "11-28 6、11-29 13、11-30 7、12-01 7、12-02 17、12-03 72、12-04 33。反応したアカウント計2（12-03 1、12-04 1）",
+   "facebook": "ページのフォロワー 301（増減0）。12-03リール再生10、ほかは取得不可",
+   "non_production_reference": "代表のリール 11-29（リーチ14・3秒42.9%）、12-02（17・47.1%）、カルーセル 12-04（16）。比較対象外",
+   "twelve_post_check": "新ルールの月曜・木曜の公開が12-03で12本。保存・シェア・コメント1以上は0本（金曜のトライアルリール11-20に保存1のみ）"
+  }
+ ],
+ "rule_change": "2026-10-13: 紹介を増やす構成へ。月曜20:00カルーセル／木曜20:00リール（7〜12秒）、各ストーリーズは新着のお知らせのみ。タグは主題4＋#ボディチューニング。締めは問い1つ・保存・DM送付・紹介のご案内。2026-11-12頃（8本後）に時刻と型を見直す。 ／2026-10-13追記: 紹介の受け方を「ご紹介者のお名前を添えてDM」に変更。配色をゴールドとホワイトに変更。フォロワー中のお客様は約3割（代表談）のため、line.txt での個別送付を紹介の主な起点とする。 ／2026-10-18: 目的をフォロワー増加とエンゲージメント向上に変更（新規集客は紹介のみ）。7人体制（制作は1回の実行内の工程、分析は土曜の週次分析）。最後のスライド・コマを保存とフォローのカードへ変更、紹介制はキャプション末尾の1文に。金曜20:00にトライアルリールを追加。post.json に keyword（キャプション冒頭80字以内）と brand を必須化。数値の取得は週次分析が担当。",
+ "referrals": [
+  {
+   "note": "代表から伝えられた紹介でのお問い合わせ・ご来店の数だけを記録する。2026-10-13時点で記録なし。"
+  }
+ ],
+ "next_trial_slot": "2026-12-18T20:00:00+09:00",
+ "discovery_series": "40代のカラダ図鑑 / BODY NOTE（金曜トライアルリール。6カテゴリーの順番とは別枠）",
+ "discovery_log": [
+  {
+   "slot": "2026-10-23T20:00:00+09:00",
+   "format": "trial_reel+story（保存版リマインド：2026-10-19_posture）",
+   "theme": "筋肉の量がはっきり減りはじめるのは40代の終わりごろで、主に下半身",
+   "send_to": "「最近、脚が弱くなった気がする」と話していた同年代の友人",
+   "keyword": "筋肉量",
+   "evidence": "Janssen I, Heymsfield SB, Wang ZM, Ross R. Skeletal muscle mass and distribution in 468 men and women aged 18-88 yr. J Appl Physiol 2000;89:81-88（PMID 10904038。抄録をBioblast/MitoFitの転載で確認：全身MRI、男女468人、絶対量の目立つ減少は50歳前後（fifth decadeの終わり）から、主に下半身。年代の異なる人を比べた研究で縦断ではない。PubMed本体と出版社ページは取得できず）",
+   "folder": "posts/rapre/2026-10-23_muscle",
+   "metricool_ids": [
+    403022716,
+    403022744
+   ]
+  },
+  {
+   "slot": "2026-10-30T20:00:00+09:00",
+   "format": "trial_reel+story（保存版リマインド：2026-10-26_calcium）",
+   "theme": "1日に使うエネルギー（代謝）は、カラダの大きさや筋肉などの量をそろえて比べると20〜60歳でほぼ一定で、ゆるやかに下がるのは60歳以降",
+   "send_to": "「40代になって代謝が落ちたから」と話す同年代の友人",
+   "keyword": "代謝",
+   "evidence": "Pontzer H, Yamada Y, Sagayama H, et al.; IAEA DLW Database Consortium. Daily energy expenditure through the human life course. Science 2021;373(6556). doi:10.1126/science.abe5017（LJMU Research Onlineの書誌・抄録で確認：二重標識水法による1日の総エネルギー消費、生後8日〜95歳の男女、除脂肪量で調整すると20〜60歳で安定し60歳以降に低下。29か国・60歳以降は年0.7%程度の低下はGEN（Genetic Engineering & Biotechnology News）の記事で確認。参加者数は資料間で表記が異なるため投稿に載せず。横断データで、除脂肪量を調整した値である点を明記）",
+   "folder": "posts/rapre/2026-10-30_metabolism",
+   "metricool_ids": [
+    409929766,
+    409929789
+   ]
+  },
+  {
+   "slot": "2026-11-06T20:00:00+09:00",
+   "format": "trial_reel+story（保存版リマインド：2026-11-02_winterskin）",
+   "theme": "手元の文字が見えにくくなるのは、目の中のレンズ（水晶体）が硬く柔軟性を失うためで、年齢による自然な変化として多くは45歳を過ぎたころから誰にでも起こる",
+   "send_to": "スマートフォンを少し離して文字を読むようになった同年代の友人",
+   "keyword": "老眼",
+   "evidence": "National Eye Institute (NIH)「Presbyopia」nei.nih.gov のページ本文で確認：老視は誰にでも起こり通常45歳以降、水晶体が硬く柔軟性を失いピントが合わなくなる、正常な加齢変化、症状に読み物を遠ざける、初期は明るい照明や大きな文字で対応／日本眼科医会 第28回日本眼科記者懇談会 報道用資料（杏林大学 山田昌和「アイフレイル」2024-09-03、gankaikai.or.jp PDF）で、加齢による代表的な目の変化として水晶体の硬化・調節力の低下を確認。調節力の数値と日本人の発症年齢の統計は未確認のため投稿に載せず。水晶体の語はcheck.mjsの「体」表記規則に当たるため「目の中のレンズ」と表記。",
+   "folder": "posts/rapre/2026-11-06_nearvision",
+   "metricool_ids": [
+    417577627,
+    417577647
+   ]
+  },
+  {
+   "slot": "2026-11-13T20:00:00+09:00",
+   "format": "trial_reel+story（保存版リマインド：2026-11-09_uprightposture。ストーリーズは instagram＋facebook）",
+   "theme": "眠りについたあとに目が覚めている時間（中途覚醒）は、30歳ごろから10年ごとに約10分ずつ長くなる。深い眠りの割合もゆるやかに減る（10-12の睡眠とお肌のバリア機能とは別の切り口：年齢と眠りの構造）",
+   "send_to": "「最近、夜中に目が覚めるようになった」と話す同年代の友人",
+   "keyword": "夜中に目が覚める",
+   "evidence": "Ohayon MM, Carskadon MA, Guilleminault C, Vitiello MV. Meta-analysis of quantitative sleep parameters from childhood to old age in healthy individuals. Sleep 2004;27(7):1255-1273（PMID 15586779。med.upenn.edu 掲載の本文PDFで確認：65研究・5〜102歳の健康な3,577人、終夜ポリソムノグラフィーまたはアクチグラフィー。成人で総睡眠時間・睡眠効率・徐波睡眠の割合が年齢とともに低下、WASOは増加。本文「WASO consistently increased about 10 minutes per decade of age from 30 years」。性別の解析で関連は男女ほぼ同じ。対象のスクリーニングの質で効果量が変わると著者が記載。記述的な研究のまとめで縦断ではない。PubMedのページ本体は取得できず）／参考：健康長寿ネット「高齢者の睡眠」（2023-03-08更新）で、加齢により深いノンレム睡眠が減り途中覚醒が増え眠りが浅くなる旨を確認",
+   "folder": "posts/rapre/2026-11-13_nightwaking",
+   "metricool_ids": [
+    425517338,
+    425517355
+   ],
+   "note": "2026-11-12 19:53の木曜実行で予約2件（トライアルリール instagram のみ・ストーリーズ instagram＋facebook、20:00、draftではない、PENDING）を読み戻して確認。"
+  },
+  {
+   "slot": "2026-11-20T20:00:00+09:00",
+   "format": "trial_reel+story（保存版リマインド：2026-11-16_iron。ストーリーズは instagram＋facebook）",
+   "theme": "更年期は閉経（月経が1年間ない状態）をはさんだ前後5年ずつ、約10年の期間。閉経の平均年齢は50.5歳で、平均にあてはめると45歳ごろから更年期に入る計算。女性ホルモンが大きく減る時期で、不調の出方は人それぞれ（過去のお肌ケア『ターンオーバー・エストロゲン・乾燥』とは別の切り口：ライフステージの時期の目安）",
+   "send_to": "「最近、なんだか調子が前と違う」と話す同年代の友人",
+   "keyword": "更年期",
+   "evidence": "スマート・ライフ・プロジェクト（厚生労働省 健康日本21アクション支援システム）女性の健康週間ページ kennet.mhlw.go.jp/slp/event/womens_health/2022/page2.html の本文で確認：閉経（1年間月経がない状態）の平均年齢は50.5歳、閉経を挟んだ前後10年を更年期、女性ホルモン分泌の低下による身体的・精神的症状、個人差が大きい（更新日の記載なし）／厚生労働省「働く女性の心とからだの応援サイト」専門家コラム（星野寛美 産婦人科医）bosei-navi.mhlw.go.jp/health/column-21.html の本文で確認：更年期は閉経の前後それぞれ5年間・計10年間、女性ホルモンが急激に減少し不調が現れやすい、不調はさまざま、婦人科で相談を（掲載日の記載なし）。『45歳ごろ』は平均50.5歳から5年を引いた計算で、統計値ではないと明記。",
+   "folder": "posts/rapre/2026-11-20_menopause",
+   "metricool_ids": [
+    434047276,
+    434047293
+   ],
+   "note": "2026-11-19 19:56の木曜実行で予約2件（トライアルリール instagram のみ・shareTrialAutomatically=false、ストーリーズ instagram＋facebook、20:00、draftではない、PENDING）を読み戻して確認。"
+  },
+  {
+   "slot": "2026-11-27T20:00:00+09:00",
+   "format": "trial_reel+story（保存版リマインド：2026-11-23_water。ストーリーズは instagram＋facebook）",
+   "theme": "「50歳で半分の人が、髪の半分以上が白髪」という通説に対し、世界調査では50歳で髪の半分以上が白髪の人は6〜23%。地域・生まれつきの髪の色で差があり、アジア系・アフリカ系は同年代のヨーロッパ系より少なめ（過去テーマに髪・白髪はなし：見た目の年齢変化の実際の割合）",
+   "send_to": "「白髪が増えてきた」と気にしている同年代の友人",
+   "keyword": "白髪",
+   "evidence": "Panhard S, Lozano I, Loussouarn G. Greying of the human hair: a worldwide survey, revisiting the '50' rule of thumb. Br J Dermatol 2012;167(4):865-873. doi:10.1111/j.1365-2133.2012.11095.x（書誌は ouci.dntb.gov.ua で確認、抄録は同ページに無し）／Cosmetics Design Europe 2012-10-02の記事で確認：L'Oréalの研究、健康な男女4,192人、専門家が標準見本と比較して判定、50歳で半分以上が白髪の人は世界で6〜23%（地域と生まれつきの髪の色による）、アジア系・アフリカ系は同年代のヨーロッパ系より少ない、45〜65歳の74%に白髪／Acer E ほか An Bras Dermatol 2020;95(4):439-446（PMC7335883 本文）で、Panhardらが6〜23%と報告した旨を確認。限界：横断調査、目視判定、化粧品会社による研究。Panhard本文・抄録は直接読めていない。",
+   "folder": "posts/rapre/2026-11-27_greyhair",
+   "metricool_ids": [
+    442937465,
+    442937480
+   ],
+   "note": "2026-11-26 19:52の木曜実行で予約2件（トライアルリール instagram のみ・shareTrialAutomatically=false、ストーリーズ instagram＋facebook、20:00、draftではない、PENDING）を読み戻して確認。"
+  },
+  {
+   "slot": "2026-12-04T20:00:00+09:00",
+   "prepared_at": "2026-12-03 09:30（木）代表の「進めます」の指示で、定時の木曜実行より前に制作",
+   "format": "trial_reel+story（保存版リマインド：2026-11-23_water。11-30のカルーセルはMetricoolの月20件の上限で未公開のため直近の公開済みカルーセルを使用。ストーリーズは instagram＋facebook）",
+   "theme": "聞こえの変化は40代から：厚生労働省のページでは、一般的に40歳代から聴力が低下する傾向があると言われ、65歳を超えると聞こえにくさを感じる人が急激に増え、75歳以上では約半数が聞こえにくさを感じているとも言われている（過去テーマに聴覚はなし。11-06の手元の見えにくさとは別の感覚）",
+   "send_to": "「最近テレビの音が大きくなった」と話している同年代の友人",
+   "keyword": "聞こえにくい",
+   "evidence": "厚生労働省「『聞こえにくさ』感じていませんか？」（mhlw.go.jp/nanntyou/aging.html 本文で確認。協力：日本耳鼻咽喉科頭頸部外科学会。日付表示なし）：「一般的に40歳代から聴力が低下する傾向があると言われており、65歳を超えると、聞こえにくさを感じる人が急激に増え」、75歳以上は約半数が聞こえにくさを感じているとも、聞こえにくさを感じたら耳鼻咽喉科を受診、大音量を避ける等。限界：一般的な傾向の紹介で、個別の研究データは示されていない。「高い音から」は同ページに記述がなく不使用",
+   "folder": "posts/rapre/2026-12-04_hearing",
+   "metricool_ids": [
+    451836467,
+    451836479
+   ],
+   "note": "2026-12-03 09:31 予約2件（トライアルリール instagram のみ・shareTrialAutomatically=false、ストーリーズ instagram＋facebook、20:00、draftではない、PENDING）を読み戻して確認。 2026-12-03 19:50の定時木曜実行でも2件（20:00、draftではない、PENDING、トライアルリール shareTrialAutomatically=false）を再確認。"
+  },
+  {
+   "slot": "2026-12-11T20:00:00+09:00",
+   "format": "trial_reel+story（保存版リマインド：2026-12-07_salt。ストーリーズは instagram＋facebook）",
+   "theme": "身長は30歳ごろから縮みだす：米国ボルチモア加齢縦断研究で、男女とも身長は約30歳から縮みはじめ年齢とともに加速、女性の平均は30〜70歳で約5cm・80歳までに約8cm低下（男性より大きい）（過去テーマに身長はなし。10-23の筋肉量、10-26のカルシウムとは別の切り口：身長の年齢変化）",
+   "send_to": "「健康診断で身長が少し低くなっていた」と話している同年代の友人",
+   "keyword": "身長が縮む",
+   "evidence": "Sorkin JD, Muller DC, Andres R. Longitudinal change in height of men and women: implications for interpretation of the body mass index: the Baltimore Longitudinal Study of Aging. Am J Epidemiol 1999;150(9):969-77（PMID 10547143。PubMed の抄録本文で確認：17〜94歳2,084人、男性は15年で9回・女性は9年で5回測定、'height loss began at about age 30 years and accelerated with increasing age'、女性の累積低下は30〜70歳で約5cm・80歳で約8cm、女性の方が低下速度が大きい）。限界：米国の対象者の平均値、女性の追跡は9年、日本の40代女性への当てはまりは不明、原因は特定していない",
+   "folder": "posts/rapre/2026-12-11_height",
+   "metricool_ids": [
+    462201712,
+    462201736
+   ],
+   "note": "2026-12-10 19:50 予約2件（トライアルリール instagram のみ・shareTrialAutomatically=false、ストーリーズ instagram＋facebook、20:00、draftではない、PENDING）を読み戻して確認。"
+  }
+ ]
 }
