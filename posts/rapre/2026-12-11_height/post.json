@@ -1,0 +1,52 @@
+{
+  "format": "trial_reel",
+  "brand": "RAPRE",
+  "send_to": "「健康診断で身長が少し低くなっていた」と話している同年代の友人",
+  "keyword": "身長が縮む",
+  "category": "カラダ図鑑 / BODY NOTE",
+  "slot": "2026-12-11T20:00:00+09:00",
+  "reminder_of": "2026-12-07_salt",
+  "reel": {
+    "frames": [
+      {
+        "kind": "hook",
+        "sec": 3.2,
+        "eyebrow": "40代のカラダ図鑑",
+        "title": "身長は<br><em>30歳</em>ごろから<br>縮みだす。",
+        "sub": "アメリカの長期研究の<br>報告です"
+      },
+      {
+        "kind": "evidence",
+        "sec": 4.4,
+        "eyebrow": "EVIDENCE",
+        "title": "女性の平均では",
+        "items": [
+          {
+            "head": "30〜70歳で",
+            "text": "約5cm、80歳までに<br>約8cm低くなっていました",
+            "src": "Sorkin JD, et al. Am J Epidemiol 1999"
+          },
+          {
+            "head": "縮み方は",
+            "text": "年齢とともに<br>少しずつ速まっていました",
+            "src": "同上"
+          }
+        ],
+        "note": "米国の17〜94歳2,084人の平均値で、<br>個人差があります。"
+      },
+      {
+        "kind": "cta",
+        "sec": 3.0,
+        "eyebrow": "SAVE & FOLLOW",
+        "title": "健診で身長が<br>低くなっていた<br>あの方へ。",
+        "tags": ["保存して見返す", "DMで送る", "フォローする"],
+        "sub": "40代のカラダとお肌の仕組みを<br>毎週お届けしています"
+      }
+    ]
+  },
+  "story": {
+    "eyebrow": "SAVE",
+    "title": "麺類の汁、<br>何gの<br><em>塩分</em>ですか。",
+    "sub": "月曜の投稿を、保存版として<br>プロフィールからご覧ください"
+  }
+}
