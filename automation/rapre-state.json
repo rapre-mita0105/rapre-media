@@ -972,7 +972,7 @@
       "note": "代表から伝えられた紹介でのお問い合わせ・ご来店の数だけを記録する。2026-10-13時点で記録なし。"
     }
   ],
-  "next_trial_slot": "2026-12-18T20:00:00+09:00",
+  "next_trial_slot": "2026-12-25T20:00:00+09:00",
   "discovery_series": "40代のカラダ図鑑 / BODY NOTE（金曜トライアルリール。6カテゴリーの順番とは別枠）",
   "discovery_log": [
     {
@@ -1084,6 +1084,20 @@
         462201736
       ],
       "note": "2026-12-10 19:50 予約2件（トライアルリール instagram のみ・shareTrialAutomatically=false、ストーリーズ instagram＋facebook、20:00、draftではない、PENDING）を読み戻して確認。"
+    },
+    {
+      "slot": "2026-12-18T20:00:00+09:00",
+      "format": "trial_reel+story（保存版リマインド：2026-12-14_afterbath。ストーリーズは instagram＋facebook）",
+      "theme": "最大心拍数は年齢とともに下がる：健康な大人では最大心拍数がおおよそ「208−0.7×年齢」で表され（40歳で約180、50歳で約173、10年ごとに約7拍）、下がり方は男女や運動の習慣で違いが見られなかった（過去テーマに心拍・心臓はなし。10-23筋肉量、10-30代謝、11-12歩数、12-03湯船とは別の切り口：心拍の上限の年齢変化）",
+      "send_to": "最近ジョギングやジム通いを始めた同年代の友人",
+      "keyword": "心拍数",
+      "evidence": "Tanaka H, Monahan KD, Seals DR. Age-predicted maximal heart rate revisited. J Am Coll Cardiol 2001;37(1):153-156（PMID 11153730。PubMedは本文を取得できず、著者所属大学外の公開PDF webs.um.es/jlyuste/documts/tanaka.pdf の本文で確認：メタ分析351研究・492群・18,712人、検証の実測研究514人（男237・女277、18〜81歳）、HRmax=208−0.7×年齢（実測研究は209−0.7×年齢）、r=−0.90、'not different between men and women nor among sedentary'、'independent of gender and habitual physical activity status'、SD約10拍/分）。限界：海外の健康な大人の平均値、実測研究は冠動脈疾患・喫煙・一部の服薬のある方を除外、日本の40代女性への当てはまりは不明",
+      "folder": "posts/rapre/2026-12-18_maxheartrate",
+      "metricool_ids": [
+        472614838,
+        472614851
+      ],
+      "note": "2026-12-17 19:53 予約2件（トライアルリール instagram のみ・shareTrialAutomatically=false、ストーリーズ instagram＋facebook、20:00、draftではない、PENDING）を読み戻して確認。"
     }
   ]
 }
